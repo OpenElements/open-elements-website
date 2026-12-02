@@ -6,6 +6,7 @@ const expected = {
   en: {
     home: '/',
     path: '/eudiplo',
+    legacyPath: '/support-care-eudiplo',
     url: /^(?!.*\/de\/).*\/eudiplo\/?$/,
     javaUrl: /^(?!.*\/de\/).*\/support-care\/?$/,
     title: 'Connect EUDI wallets – open, and with backup.',
@@ -14,6 +15,7 @@ const expected = {
   de: {
     home: '/de/',
     path: '/de/eudiplo',
+    legacyPath: '/de/support-care-eudiplo',
     url: /\/de\/eudiplo\/?$/,
     javaUrl: /\/de\/support-care\/?$/,
     title: 'EUDI-Wallets anbinden – offen und mit Rückendeckung.',
@@ -78,6 +80,15 @@ test.describe('Support & Care EUDIPLO page', () => {
         .getByRole('link', { name: 'Support & Care: EUDIPLO' });
       await expect(link).toBeVisible();
       await link.click();
+
+      await expect(page).toHaveURL(e.url);
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(e.title);
+    });
+
+    test(`legacy URL redirects to the EUDIPLO page for ${locale}`, async ({
+      page,
+    }) => {
+      await page.goto(e.legacyPath);
 
       await expect(page).toHaveURL(e.url);
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(e.title);
