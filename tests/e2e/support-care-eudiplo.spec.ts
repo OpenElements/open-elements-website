@@ -5,16 +5,16 @@ const locales = ['en', 'de'] as const;
 const expected = {
   en: {
     home: '/',
-    path: '/support-care-eudiplo',
-    url: /^(?!.*\/de\/).*\/support-care-eudiplo\/?$/,
+    path: '/eudiplo',
+    url: /^(?!.*\/de\/).*\/eudiplo\/?$/,
     javaUrl: /^(?!.*\/de\/).*\/support-care\/?$/,
     title: 'Connect EUDI wallets – open, and with backup.',
     faq: 'Does EUDIPLO cost anything?',
   },
   de: {
     home: '/de/',
-    path: '/de/support-care-eudiplo',
-    url: /\/de\/support-care-eudiplo\/?$/,
+    path: '/de/eudiplo',
+    url: /\/de\/eudiplo\/?$/,
     javaUrl: /\/de\/support-care\/?$/,
     title: 'EUDI-Wallets anbinden – offen und mit Rückendeckung.',
     faq: 'Kostet EUDIPLO etwas?',
@@ -31,9 +31,7 @@ test.describe('Support & Care EUDIPLO page', () => {
       await page.goto(e.path);
 
       await expect(page).toHaveURL(e.url);
-      await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-        e.title,
-      );
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(e.title);
       await expect(
         page.getByRole('heading', { level: 3, name: e.faq }),
       ).toBeVisible();
@@ -63,9 +61,7 @@ test.describe('Support & Care EUDIPLO page', () => {
 
       await eudiploLink.click();
       await expect(page).toHaveURL(e.url);
-      await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-        e.title,
-      );
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(e.title);
 
       await trigger.hover();
       await javaLink.click();
@@ -84,9 +80,7 @@ test.describe('Support & Care EUDIPLO page', () => {
       await link.click();
 
       await expect(page).toHaveURL(e.url);
-      await expect(page.getByRole('heading', { level: 1 })).toHaveText(
-        e.title,
-      );
+      await expect(page.getByRole('heading', { level: 1 })).toHaveText(e.title);
     });
   }
 });
