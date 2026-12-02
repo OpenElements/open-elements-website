@@ -13,7 +13,7 @@ function getStaticRoutes(locale: string): string[] {
     'posts',
     'support-care',
     'support-care-maven',
-    'support-care-eudiplo',
+    'eudiplo',
     'updates/maven',
     'updates/junit',
     'updates/hiero',

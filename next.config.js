@@ -39,6 +39,21 @@ const nextConfig = {
         destination: '/de/support-care',
         permanent: true,
       },
+      {
+        source: '/support-care-eudiplo',
+        destination: '/eudiplo',
+        permanent: true,
+      },
+      {
+        source: '/en/support-care-eudiplo',
+        destination: '/en/eudiplo',
+        permanent: true,
+      },
+      {
+        source: '/de/support-care-eudiplo',
+        destination: '/de/eudiplo',
+        permanent: true,
+      },
     ];
   },
 };

@@ -117,8 +117,8 @@ export async function generateMetadata({
       type: 'website',
       url:
         locale === 'de'
-          ? 'https://open-elements.com/de/support-care-eudiplo'
-          : 'https://open-elements.com/support-care-eudiplo',
+          ? 'https://open-elements.com/de/eudiplo'
+          : 'https://open-elements.com/eudiplo',
       title: t('metaTitle'),
       description: t('metaDescription'),
       siteName: 'Open Elements',
