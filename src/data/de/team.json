@@ -10,50 +10,51 @@
     "visible": true
   },
   {
-    "id": "catrice",
-    "firstName": "Catrice",
-    "lastName": "Keibel",
-    "link": "/employees/catrice",
-    "bio": "Catrice hat nach ihrem Jurastudium ihre Leidenschaft für die Softwareentwicklung entdeckt. Ihre Neugierde sowie ihre Wissbegierde helfen ihr dabei, das Studium der Softwareentwicklung zu meistern und frische Impulse für Open Elements zu geben.",
-    "picture": "/team/catrice.jpg",
-    "role": "Student Assistant",
+    "id": "sandra",
+    "firstName": "Sandra",
+    "lastName": "Parsick",
+    "link": "/employees/sandra",
+    "bio": "Sandra ist Java Champion und arbeitet als Softwareentwicklerin und Consultant im Java-Umfeld. Seit 2008 beschäftigt sie sich mit agiler Softwareentwicklung in verschiedenen Rollen. Ihre Schwerpunkte liegen im Bereich Java Enterprise, Cloud, Software Craftsmanship, Open Source und in der Automatisierung von Entwicklungsprozessen. Sie engagiert sich in verschiedenen Programmkommitees und Community-Gruppen. Überdies trägt sie zu verschiedenen OSS-Projekten bei.",
+    "picture": "/team/sandra.jpg",
+    "role": "Co-CEO",
+    "tagColor": "#5CBB9E",
     "socials": [
       {
-        "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/catrice-keibel-033093348/",
-        "icon": "mdi:linkedin"
-      }
-    ],
-    "visible": false
-  },
-  {
-    "id": "jessy",
-    "firstName": "Jessy",
-    "lastName": "Ssebuliba",
-    "link": "/employees/jessy",
-    "bio": "Jessy interessiert sich für Web3-Technologien und Blockchain. Er arbeitet regelmäßig an Projekten der Eclipse Foundation und unterstützt somit die Open Source Gemeinschaft. Als engagierter Lerner freut er sich immer, sein Wissen zu teilen und zum Wachstum der breiteren Tech-Community beizutragen.",
-    "picture": "/team/jessy.jpg",
-    "role": "Software Engineer",
-    "socials": [
-      {
-        "name": "Twitter",
-        "link": "https://twitter.com/amjexsie",
-        "icon": "mdi:twitter"
-      },
-      {
-        "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/jexsie/",
-        "icon": "mdi:linkedin"
+        "name": "Mastodon",
+        "link": "https://mastodon.social/@sparsick",
+        "icon": "mdi:mastadon"
       },
       {
         "name": "GitHub",
-        "link": "https://github.com/jexsie",
+        "link": "https://github.com/sparsick",
         "icon": "mdi:github"
       },
       {
-        "name": "Portifolio",
-        "link": "https://jexsie.com",
-        "icon": "mdi:web"
+        "name": "LinkedIn",
+        "link": "https://www.linkedin.com/in/sandra-parsick/",
+        "icon": "mdi:linkedin"
+      },
+      {
+        "name": "YouTube",
+        "link": "https://youtube.com/@sandraparsick",
+        "icon": "mdi:youtube"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "motseki",
+    "firstName": "Motseki",
+    "lastName": "Khoarai",
+    "link": "/employees/motseki",
+    "bio": "Motseki ist ein leidenschaftlicher Teamleiter, der technische Expertise mit Mitarbeiterentwicklung verbindet. Mit einem technischen Führungshintergrund aus seiner Zeit in Südafrika leitet er nun das Team in Uganda remote aus Deutschland. Als lebenslanger Lerner teilt er stets gerne sein Wissen und hilft seinem Team sowie der breiteren Tech-Community beim Wachsen.",
+    "picture": "/team/motseki.jpg",
+    "role": "Team Lead",
+    "socials": [
+      {
+        "name": "LinkedIn",
+        "link": "https://www.linkedin.com/in/motseki-khoarai-24070239",
+        "icon": "mdi:linkedin"
       }
     ],
     "visible": true
@@ -98,66 +99,36 @@
     "visible": true
   },
   {
-    "id": "sandra",
-    "firstName": "Sandra",
-    "lastName": "Parsick",
-    "link": "/employees/sandra",
-    "bio": "Sandra ist Java Champion und arbeitet als freiberufliche Softwareentwicklerin und Consultant im Java-Umfeld. Seit 2008 beschäftigt sie sich mit agiler Softwareentwicklung in verschiedenen Rollen. Ihre Schwerpunkte liegen im Bereich Java Enterprise, Cloud, Software Craftsmanship, Open Source und in der Automatisierung von Entwicklungsprozessen. Sie engagiert sich in verschiedenen Programmkommitees und Community-Gruppen. Überdies trägt sie zu verschiedenen OSS-Projekten bei.",
-    "picture": "/team/sandra.jpg",
-    "role": "Co-CEO",
-    "tagColor": "#5CBB9E",
+    "id": "jessy",
+    "firstName": "Jessy",
+    "lastName": "Ssebuliba",
+    "link": "/employees/jessy",
+    "bio": "Jessy interessiert sich für Web3-Technologien und Blockchain. Er arbeitet regelmäßig an Projekten der Eclipse Foundation und unterstützt somit die Open Source Gemeinschaft. Als engagierter Lerner freut er sich immer, sein Wissen zu teilen und zum Wachstum der breiteren Tech-Community beizutragen.",
+    "picture": "/team/jessy.jpg",
+    "role": "Software Engineer",
     "socials": [
       {
         "name": "Twitter",
-        "link": "https://twitter.com/SandraParsick",
+        "link": "https://twitter.com/amjexsie",
         "icon": "mdi:twitter"
       },
       {
-        "name": "GitHub",
-        "link": "https://github.com/sparsick",
-        "icon": "mdi:github"
-      },
-      {
         "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/sandra-parsick/",
+        "link": "https://www.linkedin.com/in/jexsie/",
         "icon": "mdi:linkedin"
       },
       {
-        "name": "YouTube",
-        "link": "https://youtube.com/@sandraparsick",
-        "icon": "mdi:youtube"
+        "name": "GitHub",
+        "link": "https://github.com/jexsie",
+        "icon": "mdi:github"
+      },
+      {
+        "name": "Portifolio",
+        "link": "https://jexsie.com",
+        "icon": "mdi:web"
       }
     ],
     "visible": true
-  },
-  {
-    "id": "gerd",
-    "firstName": "Gerd",
-    "lastName": "Aschemann",
-    "link": "/employees/gerd",
-    "bio": "Gerd zeichnet sich durch seine jahrelange intensive Erfahrung als Software-Architekt mit starkem Entwicklungs- und Betriebshintergrund (DevOps) aus. Seine besondere Stärke liegt darin, sein Team und die Organisation seiner Kunden an neue Technologien und Vorgehensweisen heranzuführen und langfristig neue Methoden zu etablieren.",
-    "picture": "/team/gerd.jpg",
-    "role": "OSS Maintainer",
-    "tag": "Freelancer",
-    "tagColor": "#5CBB9E",
-    "socials": [
-      {
-        "name": "Twitter",
-        "link": "https://twitter.com/GerdAschemann",
-        "icon": "mdi:twitter"
-      },
-      {
-        "name": "GitHub",
-        "link": "https://github.com/ascheman",
-        "icon": "mdi:github"
-      },
-      {
-        "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/aschemann/",
-        "icon": "mdi:linkedin"
-      }
-    ],
-    "visible": false
   },
   {
     "id": "sebastian",
@@ -237,23 +208,6 @@
       {
         "name": "LinkedIn",
         "link": "https://www.linkedin.com/in/marcphilipp",
-        "icon": "mdi:linkedin"
-      }
-    ],
-    "visible": true
-  },
-  {
-    "id": "motseki",
-    "firstName": "Motseki",
-    "lastName": "Khoarai",
-    "link": "/employees/motseki",
-    "bio": "Motseki ist ein leidenschaftlicher Teamleiter, der technische Expertise mit Mitarbeiterentwicklung verbindet. Mit einem technischen Führungshintergrund aus seiner Zeit in Südafrika leitet er nun das Team in Uganda remote aus Deutschland. Als lebenslanger Lerner teilt er stets gerne sein Wissen und hilft seinem Team sowie der breiteren Tech-Community beim Wachsen.",
-    "picture": "/team/motseki.jpg",
-    "role": "Team Lead",
-    "socials": [
-      {
-        "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/motseki-khoarai-24070239",
         "icon": "mdi:linkedin"
       }
     ],

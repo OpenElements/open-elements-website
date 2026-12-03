@@ -27,50 +27,51 @@
     "visible": true
   },
   {
-    "id": "catrice",
-    "firstName": "Catrice",
-    "lastName": "Keibel",
-    "link": "/employees/catrice",
-    "bio": "Catrice discovered her passion for software development after studying law. Her curiosity and thirst for knowledge help her to master her studies in software development and provide fresh impetus for Open Elements.",
-    "picture": "/team/catrice.jpg",
-    "role": "Student Assistant",
+    "id": "sandra",
+    "firstName": "Sandra",
+    "lastName": "Parsick",
+    "link": "/employees/sandra",
+    "bio": "Sandra is a Java Champion and works as a software developer and consultant in the Java environment. She has been involved in agile software development in various roles since 2008. She specialises in Java Enterprise, Cloud, Software Craftsmanship, Open Source and the automation of development processes. She is involved in various programme committees and community groups. She also contributes to various OSS projects.",
+    "picture": "/team/sandra.jpg",
+    "role": "Co-CEO",
+    "tagColor": "#5CBB9E",
     "socials": [
       {
-        "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/catrice-keibel-033093348/",
-        "icon": "mdi:linkedin"
-      }
-    ],
-    "visible": false
-  },
-  {
-    "id": "jessy",
-    "firstName": "Jessy",
-    "lastName": "Ssebuliba",
-    "link": "/employees/jessy",
-    "bio": "Jessy is passionate about Web3 technologies and blockchain. He regularly contributes to the Hiero Ledger as committer, actively participating in Hackathons and supporting various open-source development projects. As a dedicated learner, he is always happy to share his knowledge and contribute to the growth of the wider tech community.",
-    "picture": "/team/jessy.jpg",
-    "role": "Software Engineer",
-    "socials": [
-      {
-        "name": "Twitter",
-        "link": "https://twitter.com/amjexsie",
-        "icon": "mdi:twitter"
-      },
-      {
-        "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/jexsie/",
-        "icon": "mdi:linkedin"
+        "name": "Mastodon",
+        "link": "https://mastodon.social/@sparsick",
+        "icon": "mdi:mastadon"
       },
       {
         "name": "GitHub",
-        "link": "https://github.com/jexsie",
+        "link": "https://github.com/sparsick",
         "icon": "mdi:github"
       },
       {
-        "name": "Portifolio",
-        "link": "https://jexsie.com",
-        "icon": "mdi:web"
+        "name": "LinkedIn",
+        "link": "https://www.linkedin.com/in/sandra-parsick/",
+        "icon": "mdi:linkedin"
+      },
+      {
+        "name": "YouTube",
+        "link": "https://youtube.com/@sandraparsick",
+        "icon": "mdi:youtube"
+      }
+    ],
+    "visible": true
+  },
+  {
+    "id": "motseki",
+    "firstName": "Motseki",
+    "lastName": "Khoarai",
+    "link": "/employees/motseki",
+    "bio": "Motseki is a passionate team lead, bridging technical expertise with people development. With a technical-lead background from his time in South Africa, he now leads the Uganda team remotely from Germany. As a lifelong learner, he is always happy to share knowledge and help his team and the wider tech community grow.",
+    "picture": "/team/motseki.jpg",
+    "role": "Team Lead",
+    "socials": [
+      {
+        "name": "LinkedIn",
+        "link": "https://www.linkedin.com/in/motseki-khoarai-24070239",
+        "icon": "mdi:linkedin"
       }
     ],
     "visible": true
@@ -115,61 +116,36 @@
     "visible": true
   },
   {
-    "id": "sandra",
-    "firstName": "Sandra",
-    "lastName": "Parsick",
-    "link": "/employees/sandra",
-    "bio": "Sandra is a Java Champion and works as a freelance software developer and consultant in the Java environment. She has been involved in agile software development in various roles since 2008. She specialises in Java Enterprise, Cloud, Software Craftsmanship, Open Source and the automation of development processes. She is involved in various programme committees and community groups. She also contributes to various OSS projects.",
-    "picture": "/team/sandra.jpg",
-    "role": "Co-CEO",
-    "tagColor": "#5CBB9E",
-    "socials": [
-      {
-        "name": "GitHub",
-        "link": "https://github.com/sparsick",
-        "icon": "mdi:github"
-      },
-      {
-        "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/sandra-parsick/",
-        "icon": "mdi:linkedin"
-      },
-      {
-        "name": "YouTube",
-        "link": "https://youtube.com/@sandraparsick",
-        "icon": "mdi:youtube"
-      }
-    ],
-    "visible": true
-  },
-  {
-    "id": "gerd",
-    "firstName": "Gerd",
-    "lastName": "Aschemann",
-    "link": "/employees/gerd",
-    "bio": "Gerd brings years of intensive experience as a software architect with a strong development and operations background (DevOps). His particular strength lies in guiding his team and the organizations of his clients toward new technologies and approaches, and establishing new methods on a long-term basis.",
-    "picture": "/team/gerd.jpg",
-    "role": "OSS Maintainer",
-    "tag": "Freelancer",
-    "tagColor": "#5CBB9E",
+    "id": "jessy",
+    "firstName": "Jessy",
+    "lastName": "Ssebuliba",
+    "link": "/employees/jessy",
+    "bio": "Jessy is passionate about Web3 technologies and blockchain. He regularly contributes to the Hiero Ledger as committer, actively participating in Hackathons and supporting various open-source development projects. As a dedicated learner, he is always happy to share his knowledge and contribute to the growth of the wider tech community.",
+    "picture": "/team/jessy.jpg",
+    "role": "Software Engineer",
     "socials": [
       {
         "name": "Twitter",
-        "link": "https://twitter.com/GerdAschemann",
+        "link": "https://twitter.com/amjexsie",
         "icon": "mdi:twitter"
       },
       {
+        "name": "LinkedIn",
+        "link": "https://www.linkedin.com/in/jexsie/",
+        "icon": "mdi:linkedin"
+      },
+      {
         "name": "GitHub",
-        "link": "https://github.com/ascheman",
+        "link": "https://github.com/jexsie",
         "icon": "mdi:github"
       },
       {
-        "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/aschemann/",
-        "icon": "mdi:linkedin"
+        "name": "Portifolio",
+        "link": "https://jexsie.com",
+        "icon": "mdi:web"
       }
     ],
-    "visible": false
+    "visible": true
   },
   {
     "id": "sebastian",
@@ -249,23 +225,6 @@
       {
         "name": "LinkedIn",
         "link": "https://www.linkedin.com/in/marcphilipp",
-        "icon": "mdi:linkedin"
-      }
-    ],
-    "visible": true
-  },
-  {
-    "id": "motseki",
-    "firstName": "Motseki",
-    "lastName": "Khoarai",
-    "link": "/employees/motseki",
-    "bio": "Motseki is a passionate team lead, bridging technical expertise with people development. With a technical-lead background from his time in South Africa, he now leads the Uganda team remotely from Germany. As a lifelong learner, he is always happy to share knowledge and help his team and the wider tech community grow.",
-    "picture": "/team/motseki.jpg",
-    "role": "Team Lead",
-    "socials": [
-      {
-        "name": "LinkedIn",
-        "link": "https://www.linkedin.com/in/motseki-khoarai-24070239",
         "icon": "mdi:linkedin"
       }
     ],
