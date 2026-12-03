@@ -18,7 +18,7 @@ Open Elements gewinnt mit Sandra Parsick eine bekannte Java- und Open-Source-Exp
 ## Open Source nachhaltig gestalten
 Open Elements steht für einen verantwortungsvollen und nachhaltigen Umgang mit Open-Source-Technologien. Wir unterstützten Organisationen dabei, offene Software sicher, zuverlässig und langfristig nutzbar zu machen. Dabei geht unser Engagement über die reine Verwendung von Open Source hinaus: Wir entwickeln Software aktiv weiter, übernehmen hierbei Verantwortung und engagieren uns in internationalen Open-Source-Organisationen und deren Governance-Strukturen.
 
-Beispielsweise nimmt Open Elements eine wichtige Position bei der Wartung, Weiterentwicklung und Sicherheitsbetreuung der weit verbreiteten Java-Komponenten Eclipse Temurin, Apache Maven, Apache Log4j, Apache Commons und JUnit ein [https://open-elements.com/de/support-care]. 
+Beispielsweise nimmt Open Elements eine wichtige Position bei der Wartung, Weiterentwicklung und Sicherheitsbetreuung der weit verbreiteten Java-Komponenten [Eclipse Temurin, Apache Maven, Apache Log4j, Apache Commons und JUnit ein](https://open-elements.com/de/support-care). 
 
 Im Bereich Digital Trust arbeiten wir außerdem als einer der zentralen Committer und offizieller Service-Partner beim Open-Source-Projekt [EUDIPLO](https://open-elements.com/de/eudiplo) mit. Dieses stellt unter dem Dach des Linux Foundation Decentralized Trust (LFDT) einen wichtigen Baustein für das EU Digital Identity (EUDI) Wallet bereit.
 
