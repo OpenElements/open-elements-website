@@ -40,9 +40,9 @@ Mit Sandra gewinnt Open Elements zusätzliche Expertise in genau diesen Bereiche
 
 ## Zwei Perspektiven, eine gemeinsame Vision
 
-![sign](/posts/2026-12-07-sandra-new-co-ceo/sign.png)
-
 Für Hendrik ist die Zusammenarbeit eine konsequente Weiterentwicklung der bisherigen Unternehmensstrategie: „Die Zusammenarbeit zwischen Sandra und mir ist über Jahre gewachsen. Was zunächst durch das gemeinsame Engagement in der Java- und Open-Source-Community begann, entwickelte sich über gemeinsame Konferenzformate und die Zusammenarbeit an Apache Maven zu einer engen Verbindung mit Open Elements. Sandra kennt das Unternehmen, seine Menschen und Projekte bereits seit der Gründung. Mit ihrer neuen Rolle wird aus dieser gewachsenen Zusammenarbeit nun eine gemeinsame Verantwortung für die strategische Zukunft des Unternehmens.“
+
+![sign](/posts/2026-12-07-sandra-new-co-ceo/sign.png)
 
 Sandra sieht in ihrer neuen Rolle die Möglichkeit, ihre bisherigen Erfahrungen mit neuen unternehmerischen Gestaltungsmöglichkeiten zu verbinden: „Open Elements verfolgt einen Ansatz, der mich schon lange überzeugt: Open Source nicht nur zu nutzen, sondern aktiv Verantwortung für die Technologien und ihre Weiterentwicklung zu übernehmen. Gemeinsam mit Hendrik und dem Team möchte ich neue Impulse setzen, nachhaltige Strukturen stärken und Open Elements als wichtigen Akteur im Open-Source-Ökosystem weiter voranbringen.“
 
