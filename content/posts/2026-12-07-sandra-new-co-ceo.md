@@ -4,8 +4,8 @@ showInBlog: true
 title: "Sandra Parsick to Become Co-CEO of Open Elements"
 slug: 
 date: 2026-12-07
-author: 
-excerpt: ""
+author: "Open Elements"
+excerpt: "Sandra Parsick becomes Co-CEO of Open Elements"
 categories: [Open Elements, Open-Source, Digital Trust, Java]
 preview_image: ""
 ---
