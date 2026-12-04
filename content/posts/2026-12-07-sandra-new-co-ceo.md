@@ -26,6 +26,8 @@ Finally, Open Elements is involved in [container.gov.de](https://container.gov.d
 
 All in all, Open Elements combines technological expertise with a commitment to strengthening open-source infrastructures in the long term and promoting digital sovereignty. But there is much more to it than that: we are actively contributing to the standards and infrastructure for government and public administration – both in Germany and internationally.
 
+![growing trees](/posts/2026-12-07-sandra-new-co-ceo/growing-trees.png)
+
 ## Who Is Sandra?
 Sandra brings many years’ experience in professional software development and a strong commitment to the international open-source community. Her areas of expertise lie particularly in Java development, software architecture and platform engineering. She is actively involved in conferences, programme committees and community projects, and contributes her experience as a speaker and author.
 
@@ -37,6 +39,9 @@ Sandra’s appointment as Co-CEO is more than just an expansion of the managemen
 With Sandra, Open Elements gains additional expertise in precisely these areas. A particular focus is on combining technical excellence, sustainable business models and a strong international community. Open Elements aims not only to benefit from open source, but also to actively contribute to ensuring that the technologies – and the people behind them – remain successful in the long term.
 
 ## Two Perspectives, One Shared Vision
+
+![sign](/posts/2026-12-07-sandra-new-co-ceo/sign.png)
+
 For Hendrik, this collaboration represents a logical progression of the company’s existing strategy: “The partnership between Sandra and myself has grown over the years. What began as a shared commitment to the Java and open-source communities evolved, through joint conference initiatives and our collaboration on Apache Maven, into a close association with Open Elements. Sandra has known the company, its people and its projects since its foundation. In her new role, this long-standing collaboration will now evolve into a shared responsibility for the company’s strategic future.”
 
 Sandra sees her new role as an opportunity to combine her existing experience with new opportunities to shape the business: “Open Elements pursues an approach that has long convinced me: not just using open source, but actively taking responsibility for the technologies and their further development. Together with Hendrik and the team, I want to provide new impetus, strengthen sustainable structures and further advance Open Elements as a key player in the open-source ecosystem.”
