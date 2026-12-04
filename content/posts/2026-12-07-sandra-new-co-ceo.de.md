@@ -26,6 +26,8 @@ Schließlich wirkt Open Elements bei [container.gov.de](https://container.gov.de
 
 Alles in allem verbindet Open Elements technologische Expertise mit dem Anspruch, Open-Source-Infrastrukturen langfristig zu stärken und digitale Souveränität zu fördern. Doch weit mehr: Wir arbeiten konkret an den Standards und an der Infrastruktur für Staat und Verwaltung mit – in Deutschland und international.
 
+![growing trees](/posts/2026-12-07-sandra-new-co-ceo/growing-trees.png)
+
 ## Wer ist Sandra?
 Sandra bringt langjährige Erfahrungen in der professionellen Softwareentwicklung und ein ausgeprägtes Engagement für die internationale Open-Source-Community mit. Ihre fachlichen Schwerpunkte liegen insbesondere in der Java-Entwicklung, Softwarearchitektur und Platform Engineering. Sie engagiert sich in Konferenzen, Programmkomitees und Community-Projekten und bringt ihre Erfahrungen als Speakerin und Autorin ein.
 
@@ -37,6 +39,9 @@ Der Einstieg von Sandra als Co-CEO ist mehr als eine Erweiterung der Geschäftsf
 Mit Sandra gewinnt Open Elements zusätzliche Expertise in genau diesen Bereichen. Ein besonderer Fokus liegt dabei auf der Verbindung von technischer Exzellenz, nachhaltigen Geschäftsmodellen und einer starken internationalen Community. Open Elements möchte nicht nur von Open Source profitieren, sondern aktiv dazu beitragen, dass die Technologien und die Menschen dahinter auch langfristig erfolgreich bleiben.
 
 ## Zwei Perspektiven, eine gemeinsame Vision
+
+![sign](/posts/2026-12-07-sandra-new-co-ceo/sign.png)
+
 Für Hendrik ist die Zusammenarbeit eine konsequente Weiterentwicklung der bisherigen Unternehmensstrategie: „Die Zusammenarbeit zwischen Sandra und mir ist über Jahre gewachsen. Was zunächst durch das gemeinsame Engagement in der Java- und Open-Source-Community begann, entwickelte sich über gemeinsame Konferenzformate und die Zusammenarbeit an Apache Maven zu einer engen Verbindung mit Open Elements. Sandra kennt das Unternehmen, seine Menschen und Projekte bereits seit der Gründung. Mit ihrer neuen Rolle wird aus dieser gewachsenen Zusammenarbeit nun eine gemeinsame Verantwortung für die strategische Zukunft des Unternehmens.“
 
 Sandra sieht in ihrer neuen Rolle die Möglichkeit, ihre bisherigen Erfahrungen mit neuen unternehmerischen Gestaltungsmöglichkeiten zu verbinden: „Open Elements verfolgt einen Ansatz, der mich schon lange überzeugt: Open Source nicht nur zu nutzen, sondern aktiv Verantwortung für die Technologien und ihre Weiterentwicklung zu übernehmen. Gemeinsam mit Hendrik und dem Team möchte ich neue Impulse setzen, nachhaltige Strukturen stärken und Open Elements als wichtigen Akteur im Open-Source-Ökosystem weiter voranbringen.“
