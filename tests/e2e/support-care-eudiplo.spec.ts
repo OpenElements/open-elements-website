@@ -9,8 +9,9 @@ const expected = {
     legacyPath: '/support-care-eudiplo',
     url: /^(?!.*\/de\/).*\/eudiplo\/?$/,
     javaUrl: /^(?!.*\/de\/).*\/support-care\/?$/,
-    title: 'Connect EUDI wallets – open, and with backup.',
+    title: 'Connect to EUDI Wallets – open, and with backing.',
     faq: 'Does EUDIPLO cost anything?',
+    demos: 'One wallet, three industries.',
   },
   de: {
     home: '/de/',
@@ -20,6 +21,7 @@ const expected = {
     javaUrl: /\/de\/support-care\/?$/,
     title: 'EUDI-Wallets anbinden – offen und mit Rückendeckung.',
     faq: 'Kostet EUDIPLO etwas?',
+    demos: 'Eine Wallet, drei Branchen.',
   },
 } as const;
 
@@ -36,6 +38,9 @@ test.describe('Support & Care EUDIPLO page', () => {
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(e.title);
       await expect(
         page.getByRole('heading', { level: 3, name: e.faq }),
+      ).toBeVisible();
+      await expect(
+        page.getByRole('heading', { level: 2, name: e.demos }),
       ).toBeVisible();
       await expect(
         page.locator('main a[href="https://github.com/EUDIPLO/eudiplo"]'),
