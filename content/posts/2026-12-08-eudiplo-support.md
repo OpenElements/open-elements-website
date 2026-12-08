@@ -87,7 +87,7 @@ the open-source project, so that our customers do not have to maintain their own
 Care for EUDIPLO' service, we provide vulnerability monitoring, updates, SBOM (Software Bill of Materials) and
 documentation, all in compliance with the Cyber Resilience Act (CRA) or other security requirements.
 
-{{< centered-image src="/posts/2026-12-08-eudiplo-support/support-care-cycle.svg" width="70%" showCaption="true" alt="The Support & Care cycle: your company, Support & Care and the supported open-source projects">}}
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/support-care-cycle.svg" width="70%" showCaption="false" alt="The Support & Care cycle: your company, Support & Care and the supported open-source projects">}}
 
 We are also planning, in collaboration with the federal government, the federal states and public IT departments, to
 provide audited and hardened container images via [container.gov.de](https://container.gov.de/), a container platform

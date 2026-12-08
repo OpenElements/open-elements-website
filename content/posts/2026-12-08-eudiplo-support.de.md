@@ -87,7 +87,7 @@ zurück ins Open-Source-Projekt fließen, sodass unsere Kunden keine eigenen For
 im Zuge von „Support & Care für EUDIPLO“ Schwachstellen-Monitoring, Updates, SBOM (Software Bill of Materials) und
 Dokumentation, alles konform mit dem Cyber Resilience Act (CRA) oder anderen Security-Anforderungen.
 
-{{< centered-image src="/posts/2026-12-08-eudiplo-support/support-care-cycle.svg" width="70%" showCaption="true" alt="Der Support-&-Care-Kreislauf: Unternehmen, Support & Care und die unterstützten Open-Source-Projekte">}}
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/support-care-cycle.svg" width="70%" showCaption="false" alt="Der Support-&-Care-Kreislauf: Unternehmen, Support & Care und die unterstützten Open-Source-Projekte">}}
 
 Geplant sind außerdem gemeinsam mit Bund, Ländern und öffentlicher IT geprüfte und gehärtete Container-Images über
 [container.gov.de](https://container.gov.de/), einer vom [ZenDiS](https://www.zendis.de/) (Zentrum für Digitale
