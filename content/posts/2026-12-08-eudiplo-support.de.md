@@ -108,6 +108,8 @@ kompatibel sind:
 
 {{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png" width="100%" showCaption="true" alt="EUDI Wallet Demos: Demo Government, Neon Nights und The Pearls">}}
 
+{{< button href="https://eudi.solutions/" label="Jetzt ausprobieren" >}}
+
 ## Warum wir auf das offene Projekt setzen
 
 Open Elements hat frühzeitig das Potenzial einer offenen Lösung der EUDI-Wallet auf Serverseite erkannt, die eigenen

@@ -109,6 +109,8 @@ wallet:
 
 {{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png" width="100%" showCaption="true" alt="EUDI Wallet Demos: Demo Government, Neon Nights and The Pearls">}}
 
+{{< button href="https://eudi.solutions/" label="Try it now" >}}
+
 ## Why we back the open project
 
 Open Elements recognised the potential of an open, server-side solution for the EUDI wallet at an early stage, but
