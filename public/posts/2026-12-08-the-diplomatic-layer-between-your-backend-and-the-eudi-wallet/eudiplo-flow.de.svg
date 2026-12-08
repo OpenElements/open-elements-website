@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" lang="de" viewBox="0 0 1000 340" width="1000" height="340" role="img" aria-labelledby="t">
+  <title id="t">Ihr Backend ruft EUDIPLO über eine JSON-API auf. EUDIPLO spricht über OpenID4VP und OpenID4VCI mit der Wallet der Nutzer, erhält eine verschlüsselte Antwort und liefert das Ergebnis per Webhook, SSE oder Polling an Ihr Backend.</title>
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#020144"/>
+    </marker>
+  </defs>
+  <style>
+    text { font-family: Montserrat, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Arial, sans-serif; fill: #020144; }
+    .box { stroke: #020144; stroke-width: 4; }
+    .name { font-size: 22px; font-weight: 700; text-anchor: middle; }
+    .lbl { font-size: 14px; font-weight: 500; text-anchor: middle; }
+    .arr { stroke: #020144; stroke-width: 3; fill: none; }
+  </style>
+  <rect width="1000" height="340" fill="#ffffff"/>
+
+  <rect class="box" x="10" y="100" width="190" height="140" rx="18" fill="#D4F0FD"/>
+  <text class="name" x="105" y="177">Ihr Backend</text>
+
+  <rect class="box" x="405" y="100" width="190" height="140" rx="18" fill="#5CBA9E"/>
+  <text class="name" x="500" y="177">EUDIPLO</text>
+
+  <rect class="box" x="800" y="100" width="190" height="140" rx="18" fill="#D4F0FD"/>
+  <text class="name" x="895" y="177">Nutzer-Wallet</text>
+
+  <!-- backend -> eudiplo -->
+  <line class="arr" x1="208" y1="145" x2="395" y2="145" marker-end="url(#a)"/>
+  <text class="lbl" x="302" y="130">JSON API</text>
+  <!-- eudiplo -> backend -->
+  <line class="arr" x1="397" y1="195" x2="210" y2="195" marker-end="url(#a)"/>
+  <text class="lbl" x="302" y="222">Webhook, SSE oder Polling</text>
+
+  <!-- eudiplo -> wallet -->
+  <line class="arr" x1="603" y1="145" x2="790" y2="145" marker-end="url(#a)"/>
+  <text class="lbl" x="698" y="130">OpenID4VP / OpenID4VCI</text>
+  <!-- wallet -> eudiplo -->
+  <line class="arr" x1="792" y1="195" x2="605" y2="195" marker-end="url(#a)"/>
+  <text class="lbl" x="698" y="222">Verschlüsselte Antwort</text>
+</svg>
