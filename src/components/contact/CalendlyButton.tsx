@@ -7,8 +7,8 @@ export default function CalendlyButton() {
   const t = useTranslations('contact.calendly');
   const handleClick = () => {
     // This would integrate with Cal.com or Calendly
-    // For now, opening the cal.com link
-    window.open('https://cal.com/open-elements/15min', '_blank');
+    // For now, opening the tymeslot.app link
+    window.open('https://tymeslot.app/open-elements', '_blank');
   };
 
   return (
