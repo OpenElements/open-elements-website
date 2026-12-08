@@ -13,6 +13,8 @@ Open Elements ist eines der ersten europäischen Unternehmen, die sich nun zum o
 professionelle Services bereitstellen. Bei dem Projekt handelt es sich um eine Open-Source-Middleware, die die mit der
 eIDAS-2.0-Verordnung (EU 2024/1183) einhergehende European Digital Identity Wallet (EUDI) auf Serverseite implementiert.
 
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/open-elements-eudiplo.svg" width="70%" showCaption="false" alt="Open Elements + EUDIPLO">}}
+
 Wir bieten im Rahmen des [„Support & Care für EUDIPLO“-Programms](/eudiplo) technischen Support zur Einführung und
 Integration von EUDIPLO in Anwendungen von Unternehmen, die EUDI künftig implementieren wollen oder müssen. Wie bei
 unserem anderen „Support & Care“-Kerngeschäft zu kritischen Java-Open-Source-Technologien stärken wir bei EUDIPLO Open
