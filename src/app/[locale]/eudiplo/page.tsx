@@ -13,6 +13,12 @@ interface EudiploPageProps {
 const ASSETS = '/support-care/eudiplo';
 const EUDIPLO_URL = 'https://eudiplo.dev';
 const EUDIPLO_GITHUB_URL = 'https://github.com/EUDIPLO/eudiplo';
+const PARADYM_URL = 'https://paradym.id/products/paradym-mobile-wallet';
+const GOVSTACK_URL = 'https://www.govstack.global';
+const DEMO_OVERVIEW_URL = 'https://eudi.solutions';
+const DEMO_GOV_URL = 'https://gov.eudi.solutions';
+const DEMO_NEON_URL = 'https://neon-nights.eudi.solutions';
+const DEMO_PEARLS_URL = 'https://pearls.eudi.solutions';
 
 const TECH_TAGS = [
   'OID4VCI',
@@ -47,9 +53,9 @@ const STEPS = [
 const FAQ_KEYS = ['cost', 'hosting', 'fork', 'languages'] as const;
 
 // Shared style fragments
-const sectionInner = 'max-w-[1240px] mx-auto px-6 sm:px-8';
+const sectionInner = 'max-w-[1240px] mx-auto px-4 sm:px-8';
 const h2Class =
-  'm-0 font-extrabold text-3xl sm:text-[40px] leading-tight text-blue';
+  'm-0 font-extrabold text-[28px] sm:text-[40px] leading-tight text-blue';
 const linkClass =
   'text-blue font-bold underline underline-offset-2 hover:text-[#3E9279] transition-colors';
 const pillPrimary =
@@ -83,7 +89,7 @@ function DoubleArrow({ width }: { width: number }) {
       height="16"
       viewBox={`0 0 ${width} 16`}
       aria-hidden="true"
-      className="max-w-full">
+      className="max-w-full max-sm:my-[52px] max-sm:rotate-90">
       <path
         d={`M10 8H${end}M10 8l7-6M10 8l7 6M${end} 8l-7-6M${end} 8l-7 6`}
         fill="none"
@@ -160,6 +166,11 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
                 className="inline-flex items-center justify-center min-h-11 rounded-full border-2 border-white px-[26px] py-3 text-base font-bold text-white no-underline transition-colors hover:bg-white hover:text-blue">
                 {t('hero.ctaProject')}
               </ExternalLink>
+              <a
+                href="#demos"
+                className="self-center px-1 py-3 text-base font-bold text-white no-underline hover:text-green">
+                {t('hero.ctaDemos')}
+              </a>
             </div>
           </div>
           <div className="flex justify-center grow basis-[260px]">
@@ -170,7 +181,7 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
                 aria-hidden="true"
                 width={230}
                 height={230}
-                className="size-44 sm:size-[230px]"
+                className="size-44 sm:size-[230px] translate-x-[10px] sm:translate-x-[14px]"
                 priority
               />
             </div>
@@ -181,7 +192,7 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
       {/* Support & Care banner */}
       <section
         aria-label={t('banner.label')}
-        className="bg-green-100 border-b border-green-200">
+        className="hidden sm:block bg-green-100 border-b border-[#BEE3D8]">
         <div
           className={`${sectionInner} py-7 flex flex-wrap items-center gap-x-10 gap-y-6`}>
           <Link href="/support-care" className="flex shrink-0 items-center">
@@ -250,6 +261,18 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
               </li>
             ))}
           </ul>
+          <div className="flex basis-full justify-center">
+            <Image
+              src={`${ASSETS}/digital-identity-verification-cloud.svg`}
+              alt=""
+              aria-hidden="true"
+              width={2730}
+              height={1312}
+              unoptimized
+              sizes="(min-width: 900px) 900px, 100vw"
+              className="block h-auto w-full max-w-[900px]"
+            />
+          </div>
         </div>
       </section>
 
@@ -280,7 +303,7 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
             </div>
 
             {/* Wallet <-> EUDIPLO */}
-            <div className="flex min-w-[120px] shrink grow-0 basis-[150px] flex-col items-center justify-center gap-2 text-center">
+            <div className="flex min-w-[120px] shrink grow-0 basis-[150px] max-sm:basis-full flex-col items-center justify-center gap-2 text-center">
               <DoubleArrow width={120} />
               <span className="font-mono text-[13px] text-blue">
                 {t('architecture.walletProtocol')}
@@ -308,7 +331,7 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
                 </span>
               </div>
 
-              <div className="flex min-w-[110px] shrink grow-0 basis-[130px] flex-col items-center justify-center gap-2 text-center">
+              <div className="flex min-w-[110px] shrink grow-0 basis-[130px] max-sm:basis-full flex-col items-center justify-center gap-2 text-center">
                 <DoubleArrow width={110} />
                 <span className="font-mono text-[13px] text-blue">
                   {t('architecture.apiProtocol')}
@@ -343,15 +366,132 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
         </div>
       </section>
 
+      {/* Live demos */}
+      <section
+        id="demos"
+        aria-label={t('demos.label')}
+        className="scroll-mt-4 bg-[#0E1530]">
+        <div
+          className={`${sectionInner} py-16 lg:py-[88px] flex flex-col gap-9`}>
+          <div className="flex flex-col gap-3.5">
+            <span className="self-start rounded-full bg-[#C9A45C] px-3.5 py-1.5 text-[13px] font-extrabold tracking-[0.06em] text-[#0E1530]">
+              {t('demos.badge')}
+            </span>
+            <h2 className="m-0 text-[28px] sm:text-[40px] font-extrabold leading-[1.15] text-white">
+              {t('demos.title')}
+            </h2>
+            <p className="m-0 text-lg leading-relaxed text-[#D8DCEA]">
+              {t('demos.intro')}
+            </p>
+          </div>
+          <div className="flex flex-wrap gap-5">
+            <a
+              href={DEMO_GOV_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex min-w-0 grow basis-[320px] flex-col gap-3.5 rounded-[18px] border-b-[6px] border-[#1E3A7A] bg-white p-7 no-underline">
+              <span className="text-[13px] font-bold text-[#3E9279]">
+                {t('demos.gov.label')}
+              </span>
+              <h3 className="m-0 text-[26px] font-bold text-[#0E1530]">
+                {t('demos.gov.title')}
+              </h3>
+              <span className="text-base leading-[1.55] text-[#1A1A1A]">
+                {t('demos.gov.desc')}
+              </span>
+              <span className="mt-auto text-[15px] font-bold text-[#0E1530]">
+                {t('demos.open')}
+              </span>
+            </a>
+            <a
+              href={DEMO_NEON_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex min-w-0 grow basis-[320px] flex-col gap-3.5 rounded-[18px] bg-[linear-gradient(140deg,#0A0A12_55%,#3A1036)] p-7 no-underline">
+              <span className="font-mono text-[13px] tracking-[0.08em] text-[#E9E3F0]">
+                {t('demos.neon.label')}
+              </span>
+              <h3 className="m-0 text-[30px] font-extrabold text-[#F03FC0]">
+                {t('demos.neon.title')}
+              </h3>
+              <span className="text-base leading-[1.55] text-[#E9E3F0]">
+                {t('demos.neon.desc')}
+              </span>
+              <span className="mt-auto text-[15px] font-bold text-white">
+                {t('demos.open')}
+              </span>
+            </a>
+            <a
+              href={DEMO_PEARLS_URL}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="flex min-w-0 grow basis-[320px] flex-col gap-3.5 rounded-[18px] bg-[#F4F0E8] p-7 no-underline">
+              <span className="text-[13px] font-bold text-[#3E9279]">
+                {t('demos.pearls.label')}
+              </span>
+              <h3 className="m-0 font-serif text-[30px] font-normal text-[#1F3A2E]">
+                {t.rich('demos.pearls.title', {
+                  em: chunks => <em>{chunks}</em>,
+                })}
+              </h3>
+              <span className="text-base leading-[1.55] text-[#1A1A1A]">
+                {t('demos.pearls.desc')}
+              </span>
+              <span className="mt-auto text-[15px] font-bold text-[#1F3A2E]">
+                {t('demos.open')}
+              </span>
+            </a>
+          </div>
+          <div className="flex flex-wrap items-center gap-x-7 gap-y-3 border-t border-[#2A3358] pt-6 text-[15px] leading-normal text-[#D8DCEA]">
+            <span className="min-w-0 grow basis-[420px]">
+              {t.rich('demos.footer', {
+                paradym: chunks => (
+                  <ExternalLink
+                    href={PARADYM_URL}
+                    className="font-bold text-white underline underline-offset-2 hover:text-green">
+                    {chunks}
+                  </ExternalLink>
+                ),
+              })}
+            </span>
+            <a
+              href="#contact"
+              className="shrink-0 font-bold text-white underline underline-offset-2 hover:text-green">
+              {t('demos.walkthrough')}
+            </a>
+            <ExternalLink
+              href={DEMO_OVERVIEW_URL}
+              className="shrink-0 font-bold text-white underline underline-offset-2 hover:text-green">
+              {t('demos.overview')}
+            </ExternalLink>
+          </div>
+        </div>
+      </section>
+
       {/* Why support */}
       <section className="bg-green-100">
-        <div className="max-w-[880px] mx-auto px-6 sm:px-8 py-16 lg:py-[72px] flex flex-col items-center gap-4 text-center">
-          <h2 className="m-0 text-3xl sm:text-4xl font-extrabold text-blue">
-            {t('whySupport.title')}
-          </h2>
-          <p className="m-0 text-lg sm:text-[19px] leading-relaxed">
-            {t('whySupport.text')}
-          </p>
+        <div
+          className={`${sectionInner} py-14 lg:py-[72px] flex flex-wrap items-center gap-12`}>
+          <div className="flex min-w-0 grow basis-[420px] flex-col gap-4">
+            <h2 className={h2Class}>{t('whySupport.title')}</h2>
+            <p className="m-0 text-[19px] leading-[1.65]">
+              {t('whySupport.text')}
+            </p>
+          </div>
+          <div className="flex min-w-0 grow basis-[420px] justify-center">
+            <div className="w-full max-w-[560px] rounded-[20px] bg-white p-3">
+              <Image
+                src={`${ASSETS}/app-integration.svg`}
+                alt=""
+                aria-hidden="true"
+                width={3334}
+                height={2500}
+                unoptimized
+                sizes="(min-width: 640px) 560px, 100vw"
+                className="block h-auto w-full rounded-xl"
+              />
+            </div>
+          </div>
         </div>
       </section>
 
@@ -364,14 +504,14 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
             {OFFER_ITEMS.map(item => (
               <article
                 key={item.key}
-                className="flex min-w-0 grow basis-[260px] flex-col gap-3.5 rounded-2xl border border-[#e8e6dc] p-7">
+                className="flex min-w-0 grow basis-[220px] flex-col gap-3.5 rounded-2xl border border-[#e8e6dc] p-6">
                 <Image
                   src={`${ASSETS}/${item.icon}`}
                   alt=""
                   aria-hidden="true"
-                  width={112}
-                  height={112}
-                  className="size-28 self-center"
+                  width={72}
+                  height={72}
+                  className="size-[72px] self-center"
                 />
                 <h3 className="m-0 text-xl font-bold text-blue">
                   {t(`offer.${item.key}.title`)}
@@ -388,13 +528,13 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
               </article>
             ))}
           </div>
-          <p className="m-0 rounded-xl bg-yellow-50 px-5 py-4 text-base leading-normal">
+          <p className="m-0 self-stretch rounded-xl bg-yellow-50 px-5 py-4 text-base leading-normal">
             {t.rich('offer.hosting', {
               strong,
               contact: chunks => (
-                <Link href="/contact" className={linkClass}>
+                <a href="#contact" className={linkClass}>
                   {chunks}
-                </Link>
+                </a>
               ),
             })}
           </p>
@@ -417,7 +557,13 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
                     {t(`whyUs.${key}.title`)}
                   </h3>
                   <p className="m-0 text-base leading-relaxed">
-                    {t(`whyUs.${key}.desc`)}
+                    {t.rich(`whyUs.${key}.desc`, {
+                      govstack: chunks => (
+                        <ExternalLink href={GOVSTACK_URL}>
+                          {chunks}
+                        </ExternalLink>
+                      ),
+                    })}
                   </p>
                 </div>
               </div>
@@ -474,9 +620,9 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
       </section>
 
       {/* Call to action */}
-      <section id="contact" className="px-6 sm:px-8 pb-16 lg:pb-[88px]">
-        <div className="max-w-[1240px] mx-auto flex flex-wrap items-center justify-between gap-8 rounded-3xl bg-blue p-8 sm:p-14">
-          <h2 className="m-0 min-w-0 grow basis-[480px] text-2xl sm:text-4xl font-extrabold leading-tight text-white">
+      <section id="contact" className="px-4 sm:px-8 pb-16 lg:pb-[88px]">
+        <div className="max-w-[1240px] mx-auto flex flex-wrap items-center justify-between gap-8 rounded-3xl bg-blue px-6 py-8 sm:p-14">
+          <h2 className="m-0 min-w-0 grow basis-[480px] text-[28px] sm:text-4xl font-extrabold leading-tight text-white">
             {t('cta.title')}
           </h2>
           <Link href="/contact" className={pillPrimary}>

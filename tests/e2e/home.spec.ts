@@ -66,5 +66,30 @@ test.describe('Home Page', () => {
       const pageWidth = await page.evaluate(() => document.body.scrollWidth);
       expect(pageWidth).toBe(2560);
     });
+
+    test(`what-we-do section and EUDIPLO teaser work for ${locale}`, async ({
+      page,
+    }) => {
+      await page.goto(localePath(locale));
+
+      await expect(
+        page.getByRole('heading', {
+          name: locale === 'en' ? 'What we do.' : 'Was wir tun.',
+          level: 2,
+        }),
+      ).toBeVisible();
+
+      const teaserLink = page
+        .getByRole('region', { name: 'EUDIPLO Support' })
+        .getByRole('link', {
+          name: locale === 'en' ? 'Learn more' : 'Mehr erfahren',
+        });
+      await expect(teaserLink).toBeVisible();
+      await teaserLink.click();
+
+      await expect(page).toHaveURL(
+        locale === 'en' ? /\/eudiplo\/?$/ : /\/de\/eudiplo\/?$/,
+      );
+    });
   }
 });
