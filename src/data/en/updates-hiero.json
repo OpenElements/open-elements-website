@@ -1,5 +1,493 @@
 [
   {
+    "month": "NOVEMBER",
+    "year": 2026,
+    "excerpt": "Community calls and office hours continued for the Python SDK and Hiero community, with HIP implementations in the Python SDK, NFT client APIs in Enterprise Java, mirror node, hooks and atomic batch support in Enterprise JavaScript, and website work including the Issue Explorer.",
+    "categories": [
+      {
+        "title": "Community",
+        "items": [
+          {
+            "type": "COMMUNITY",
+            "text": "Reviewed and merged contributor and dependency PRs across the Python SDK, and Hiero Enterprise Java",
+            "link": "https://github.com/pulls/search?q=is%3Apr+reviewed-by%3Amanishdait+%28repo%3Ahiero-ledger%2Fhiero-sdk-python+OR+repo%3Ahiero-ledger%2Fhiero-enterprise-java%29+merged%3A2026-11-01..2026-11-30+sort%3Aupdated-desc"
+          },
+          {
+            "type": "COMMUNITY",
+            "text": "Reviewed and merged contributor and dependency PRs across the Python SDK, Hiero website, Analytics, and SDK Automations",
+            "link": "https://github.com/pulls?q=is%3Apr+reviewed-by%3Adanielmarv+user%3Ahiero-ledger+user%3Ahiero-hackers+merged%3A2026-11-01..2026-11-30"
+          },
+          {
+            "type": "COMMUNITY",
+            "text": "Reviewed and merged contributor and dependency PRs across Hiero Solo Action and Hiero Enterprise Java",
+            "link": "https://github.com/pulls?q=is%3Apr+reviewed-by%3ANdacyayisenga-droid+org%3Ahiero-ledger+merged%3A2026-11-01..2026-11-30"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Aligned the Code of Conduct reference with the LFDT standard in the Hiero CLI",
+            "link": "https://github.com/hiero-ledger/hiero-cli/pull/2015"
+          },
+          {
+            "type": "DOCUMENTATION",
+            "text": "Fixed broken and outdated links in the SDK TCK docs, README, and mirror-node.yaml",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-tck/pull/893"
+          },
+          {
+            "type": "DOCUMENTATION",
+            "text": "Linked the Solo docs homepage feature blocks and Core Capabilities cards to their docs pages",
+            "link": "https://github.com/hiero-ledger/solo-docs/pull/351"
+          },
+          {
+            "type": "COMMUNITY",
+            "text": "Reviewed and merged contributor and dependency PRs across Hiero Enterprise JavaScript and the JavaScript SDK",
+            "link": "https://github.com/pulls?q=is%3Apr+reviewed-by%3AJexsie+%28repo%3Ahiero-hackers%2Fhiero-enterprise-js+OR+repo%3Ahiero-ledger%2Fhiero-sdk-js%29+merged%3A2026-11-01..2026-11-30"
+          }
+        ]
+      },
+      {
+        "title": "Enterprise Java",
+        "items": [
+          {
+            "type": "FEATURE",
+            "text": "Added EventLog For Contract Listener",
+            "link": "https://github.com/hiero-ledger/hiero-enterprise-java/pull/415"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Override the guava dependency to 33.7.2",
+            "link": "https://github.com/hiero-ledger/hiero-enterprise-java/pull/417"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Skip the docs preview deploy for PR from forks and run a docs build check for them instead",
+            "link": "https://github.com/hiero-ledger/hiero-enterprise-java/pull/425"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Added auto-renew, expiration, immutable topics and clear operations to TopicClient",
+            "link": "https://github.com/hiero-ledger/hiero-enterprise-java/pull/407"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Bump Solo to v0.95.0 in hiero-solo-action",
+            "link": "https://github.com/hiero-ledger/hiero-solo-action/pull/168"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Added shard and realm inputs to hiero-solo-action so networks can be deployed with custom shard and realm IDs",
+            "link": "https://github.com/hiero-ledger/hiero-solo-action/pull/175"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Released hiero-solo-action v0.27.0",
+            "link": "https://github.com/hiero-ledger/hiero-solo-action/releases/tag/v0.27.0"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Released hiero-solo-action v0.28.0",
+            "link": "https://github.com/hiero-ledger/hiero-solo-action/releases/tag/v0.28.0"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Added an enableMirrorIngress input to hiero-solo-action to expose the mirror node through its ingress",
+            "link": "https://github.com/hiero-ledger/hiero-solo-action/pull/169"
+          }
+        ]
+      },
+      {
+        "title": "Hiero Website",
+        "items": [
+          {
+            "type": "FEATURE",
+            "text": "Added weekly blog posts for updates in the Hiero Organization",
+            "link": "https://github.com/hiero-ledger/hiero-website/pull/757"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Added a community events section to the home page, fed by event recaps on the blog",
+            "link": "https://github.com/hiero-ledger/hiero-website/pull/723"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Pinned Lychee to v0.23.0 so the link check can run",
+            "link": "https://github.com/hiero-ledger/hiero-website/pull/724"
+          },
+          {
+            "type": "SECURITY",
+            "text": "Resolved open Dependabot security alerts, including DoS fixes in the toml parser",
+            "link": "https://github.com/hiero-ledger/hiero-website/pull/725"
+          }
+        ]
+      },
+      {
+        "title": "Python SDK",
+        "items": [
+          {
+            "type": "MAINTENANCE",
+            "text": "Began removal of CryptoGetAccountBalanceQuery",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-python/pull/2806"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Override transitive dependencies for jest",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-python/pull/2760"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Implemented _from_protobuf method to the contract transactions",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-python/pull/2766"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Implemet from_protobuf for the token_lifecycle transaction",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-python/pull/2791"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Added utility for rlp ethereum encoding helpers",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-python/pull/2798"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Added signature inspection with signable_node_body_bytes_list, get_signatures, and transaction hash getters",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-python/pull/2753"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Added MirrorNodeContractCallQuery and MirrorNodeContractEstimateGasQuery",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-python/pull/2784"
+          }
+        ]
+      },
+      {
+        "title": "Java SDK",
+        "items": [
+          {
+            "type": "IMPROVEMENT",
+            "text": "Refactor NodeAddress from_protobuf method to only use serviceEndpoint",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-java/pull/3045"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Align AddressBookResponse fields with the TCK specification",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-java/pull/3037"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Kept a -SNAPSHOT version in version.txt on main between releases",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-java/pull/3081"
+          }
+        ]
+      },
+      {
+        "title": "Go SDK",
+        "items": [
+          {
+            "type": "FEATURE",
+            "text": "Added getTopicInfo method to TCK server",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-go/pull/1894"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Added getTokenNftInfo method to TCK server",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-go/pull/1910"
+          },
+          {
+            "type": "SECURITY",
+            "text": "Limited the number of values ABI decoding can produce, so crafted contract results can no longer exhaust memory",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-go/pull/1897"
+          },
+          {
+            "type": "SECURITY",
+            "text": "Added fuzz tests for RLP and ABI decoding",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-go/pull/1889"
+          },
+          {
+            "type": "SECURITY",
+            "text": "Added fuzz tests for key parsing",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-go/pull/1907"
+          },
+          {
+            "type": "SECURITY",
+            "text": "Added fuzz tests for entity ID, Hbar, and mnemonic parsing",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-go/pull/1908"
+          },
+          {
+            "type": "SECURITY",
+            "text": "Added fuzz tests for EthereumTransactionData and TransactionFromBytes",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-go/pull/1906"
+          }
+        ]
+      },
+      {
+        "title": "JavaScript SDK",
+        "items": [
+          {
+            "type": "BUG_FIX",
+            "text": "Kept every chunk when decoding a multi-chunk TopicMessageSubmitTransaction with fromBytes()",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4719"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added property-based tests for entity IDs with fast-check",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4672"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Only treated a complete DER private key as DER in isDerKey",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4651"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Took the client's shard and realm from the nodes in setNetwork()",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4661"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Decoded a ScheduleCreateTransaction without a scheduled transaction",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4716"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Threw a clear error for a custom fee without its details",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4717"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Threw a clear error for a transfer, allowance or rejection without an ID",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4718"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Rejected malformed DER input with an invalid DER error",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4745"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Rejected PEM input that is not a private key with a BadKeyError",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4746"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Carried chunk valid start nanos into the seconds and read the chunk interval from the full valid starts",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4783"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Backed off a failing mirror node in TopicMessageQuery subscriptions",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4810"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Used the mirror node address as is and followed Solo's local ports",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4662"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Registered the SDK classes in one registry module",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4658"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Listed the files with side effects instead of declaring sideEffects: true, so bundlers can tree-shake the SDK",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4673"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Bundled the packed packages in tests and checked that fromBytes() finds every class",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4631"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added integration tests for non-zero shard and realm",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4645"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added toBytes() and fromBytes() round-trip tests for 19 transactions",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4682"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added property tests for Transaction.fromBytes() on random input",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4692"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added property tests for the hex, UTF-8, RLP, base64, DER and PEM encodings",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4736"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Covered the Client and Network configuration with unit tests",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4750"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Covered the Ethereum transaction data classes with unit tests",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4751"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added the missing unit tests for the file, schedule and freeze transactions and queries",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4755"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added the missing unit tests for the node transactions and network queries",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4758"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added the missing unit tests for the topic transactions and queries",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4759"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added the missing unit tests for the receipt and record queries and BatchTransaction",
+            "link": "https://github.com/hiero-ledger/hiero-sdk-js/pull/4762"
+          }
+        ]
+      },
+      {
+        "title": "Analytics",
+        "items": [
+          {
+            "type": "IMPROVEMENT",
+            "text": "Tracked ingest state per repository with staggered self-healing refreshes and salvage of partial GitHub fetches",
+            "link": "https://github.com/hiero-hackers/analytics/pull/624"
+          },
+          {
+            "type": "SECURITY",
+            "text": "Bumped shadcn to 4.23.1 to pull in minimatch 11 and close a denial-of-service advisory",
+            "link": "https://github.com/hiero-hackers/analytics/pull/689"
+          }
+        ]
+      },
+      {
+        "title": "Enterprise JavaScript",
+        "items": [
+          {
+            "type": "FEATURE",
+            "text": "Ran core and mirror in browsers and React Native without Node-only APIs",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/427"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Associated several tokens with an account in one transaction",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/466"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Added AccountService.transfer for multi-party and approved transfers",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/467"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Let HieroContext sign through an operator signer instead of a private key",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/468"
+          },
+          {
+            "type": "FEATURE",
+            "text": "Refreshed the mirror node OpenAPI snapshot to v0.168.0-SNAPSHOT and added child to contract results",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/456"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Added a TCK adapter so the SDK TCK runs against enterprise-core",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/376"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Gave input errors the status the network would return",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/445"
+          },
+          {
+            "type": "IMPROVEMENT",
+            "text": "Reported INVALID_SIGNATURE when deleteAccount has no accountKey",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/446"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Reported network statuses for schedule input and exposed schedule signers",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/449"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Reported network statuses for file and receipt input",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/450"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Reported network statuses for token input",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/451"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Reported network statuses for contract input",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/452"
+          },
+          {
+            "type": "BUG_FIX",
+            "text": "Warned through console.warn on React Native, whose process has no emitWarning",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/471"
+          },
+          {
+            "type": "SECURITY",
+            "text": "Patched the vite and fast-uri advisories",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/448"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Ran the TCK on main and showed its status in the README",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/454"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Ran the Solo jobs separately and skipped them for mirror-only changes",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/457"
+          },
+          {
+            "type": "DOCUMENTATION",
+            "text": "Generated API documentation with TypeDoc",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/428"
+          },
+          {
+            "type": "DOCUMENTATION",
+            "text": "Added difficulty-tiered issue templates and a create-issue skill",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/426"
+          },
+          {
+            "type": "DOCUMENTATION",
+            "text": "Documented the TCK for contributors and recorded why tests are skipped",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/470"
+          },
+          {
+            "type": "DOCUMENTATION",
+            "text": "Documented browser and React Native setup, with Vite and Expo samples",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/pull/472"
+          },
+          {
+            "type": "MAINTENANCE",
+            "text": "Released hiero-enterprise-js v0.6.0",
+            "link": "https://github.com/hiero-hackers/hiero-enterprise-js/releases/tag/v0.6.0"
+          }
+        ]
+      }
+    ],
+    "contributors": {
+      "supportAndCare": [
+        "https://github.com/Ndacyayisenga-droid",
+        "https://github.com/danielmarv",
+        "https://github.com/jexsie"
+      ],
+      "community": [
+        "https://github.com/aceppaluni",
+        "https://github.com/manishdait"
+      ]
+    }
+  },
+  {
     "month": "SEPTEMBER",
     "year": 2026,
     "excerpt": "Community calls and office hours continued for the Python SDK and Hiero community, with HIP implementations in the Python SDK, NFT client APIs in Enterprise Java, and website work including the Issue Explorer.",
