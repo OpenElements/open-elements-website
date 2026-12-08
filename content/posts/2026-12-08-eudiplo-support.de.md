@@ -19,7 +19,7 @@ unserem anderen „Support & Care“-Kerngeschäft zu kritischen Java-Open-Sourc
 Source, offene Standards und digitale Souveränität – ohne Vendor-Lock-in, dafür aber nach dem Prinzip: Wer mit Open
 Source Geld verdient, gibt nachweisbar etwas an das entsprechende Projekt zurück.
 
-![Eine Person teilt Nachweise aus ihrer Wallet über eine Middleware mit einer Unternehmensanwendung](/posts/2026-12-08-eudiplo-support/eudi-wallet-flow.svg)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-flow.svg" width="80%" showCaption="true" alt="Eine Person teilt Nachweise aus ihrer Wallet über eine Middleware mit einer Unternehmensanwendung">}}
 
 ## Warum EUDI?
 
@@ -38,7 +38,7 @@ Krankenhäuser, Hochschulen und sehr große Online-Plattformen. In Deutschland s
 Bundesministerium für Digitales und Staatsmodernisierung (BMDS) verantwortete Wallet unter dem Namen
 [„d-you“](https://d-you.gov.de/) zur Verfügung.
 
-![Menschen in ganz Europa nutzen ihre EUDI-Wallet auf dem Smartphone](/posts/2026-12-08-eudiplo-support/eudi-europe.svg)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-europe.svg" width="80%" showCaption="true" alt="Menschen in ganz Europa nutzen ihre EUDI-Wallet auf dem Smartphone">}}
 
 ## Was ist EUDIPLO?
 
@@ -61,7 +61,7 @@ Bei EUDIPLO geht es um zwei zentrale Aufgaben:
 - **Nachweise ausstellen (Issuance):** Mit einem Aufruf kann eine Organisation selbst Nachweise in die Wallet
   ausstellen, etwa einen Mitarbeiterausweis oder ein Zertifikat.
 
-![Architektur: Die EUDI-Wallet kommuniziert verschlüsselt per OID4VCI/OID4VP mit EUDIPLO, das per HTTP-API mit eurer Unternehmensanwendung verbunden ist](/posts/2026-12-08-eudiplo-support/eudiplo-architecture-de.svg)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudiplo-architecture-de.svg" width="100%" showCaption="true" alt="Architektur: Die EUDI-Wallet kommuniziert verschlüsselt per OID4VCI/OID4VP mit EUDIPLO, das per HTTP-API mit eurer Unternehmensanwendung verbunden ist">}}
 
 Die Informationen der Kommunikation mit und aus der Wallet werden im Sinne des Datenschutzes verschlüsselt und nur auf
 eigenen Servern entschlüsselt. Daten werden ohne die Erhebung etwaiger Analytics nach einer einstellbaren Frist
@@ -87,7 +87,7 @@ zurück ins Open-Source-Projekt fließen, sodass unsere Kunden keine eigenen For
 im Zuge von „Support & Care für EUDIPLO“ Schwachstellen-Monitoring, Updates, SBOM (Software Bill of Materials) und
 Dokumentation, alles konform mit dem Cyber Resilience Act (CRA) oder anderen Security-Anforderungen.
 
-![Der Support-&-Care-Kreislauf: Unternehmen, Support & Care und die unterstützten Open-Source-Projekte](/posts/2026-12-08-eudiplo-support/support-care-cycle.svg)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/support-care-cycle.svg" width="70%" showCaption="true" alt="Der Support-&-Care-Kreislauf: Unternehmen, Support & Care und die unterstützten Open-Source-Projekte">}}
 
 Geplant sind außerdem gemeinsam mit Bund, Ländern und öffentlicher IT geprüfte und gehärtete Container-Images über
 [container.gov.de](https://container.gov.de/), einer vom [ZenDiS](https://www.zendis.de/) (Zentrum für Digitale
@@ -106,7 +106,7 @@ kompatibel sind:
 3. **The Pearls (Luxushotel):** Man bucht ein Zimmer und weist sich dabei per Wallet aus; das Hotel kann zusätzlich
    selbst einen Nachweis in die Wallet ausstellen (Verifikation und Ausstellung).
 
-[![EUDI Wallet Demos: Demo Government, Neon Nights und The Pearls](/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png)](https://eudi.solutions/)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png" width="100%" showCaption="true" alt="EUDI Wallet Demos: Demo Government, Neon Nights und The Pearls">}}
 
 ## Warum wir auf das offene Projekt setzen
 

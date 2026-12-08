@@ -20,7 +20,7 @@ EUDIPLO we promote open source, open standards and digital sovereignty – witho
 the principle that anyone who makes money from open source must demonstrably give something back to the relevant
 project.
 
-![A person shares credentials from their wallet with an enterprise application via a middleware](/posts/2026-12-08-eudiplo-support/eudi-wallet-flow.svg)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-flow.svg" width="80%" showCaption="true" alt="A person shares credentials from their wallet with an enterprise application via a middleware">}}
 
 ## Why EUDI?
 
@@ -40,7 +40,7 @@ hospitals, universities and very large online platforms. In Germany, the digital
 Bundesministerium für Digitales und Staatsmodernisierung (BMDS) will be available from January 2027 under the name
 ['d-you'](https://d-you.gov.de/en).
 
-![People across Europe using their EUDI wallet on their smartphones](/posts/2026-12-08-eudiplo-support/eudi-europe.svg)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-europe.svg" width="80%" showCaption="true" alt="People across Europe using their EUDI wallet on their smartphones">}}
 
 ## What is EUDIPLO?
 
@@ -61,7 +61,7 @@ EUDIPLO has two key tasks:
 - **Issuance:** With a single call, an organisation can issue its own credentials to the wallet, such as an employee ID
   card or a certificate.
 
-![Architecture: the EUDI wallet talks to EUDIPLO via encrypted OID4VCI/OID4VP, and EUDIPLO connects to the enterprise service via an HTTP API](/posts/2026-12-08-eudiplo-support/eudiplo-architecture-en.svg)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudiplo-architecture-en.svg" width="100%" showCaption="true" alt="Architecture: the EUDI wallet talks to EUDIPLO via encrypted OID4VCI/OID4VP, and EUDIPLO connects to the enterprise service via an HTTP API">}}
 
 Information relating to communications with and from the wallet is encrypted in accordance with data protection
 regulations and is only decrypted on your own servers. Data is deleted after a configurable period, without any
@@ -87,7 +87,7 @@ the open-source project, so that our customers do not have to maintain their own
 Care for EUDIPLO' service, we provide vulnerability monitoring, updates, SBOM (Software Bill of Materials) and
 documentation, all in compliance with the Cyber Resilience Act (CRA) or other security requirements.
 
-![The Support & Care cycle: your company, Support & Care and the supported open-source projects](/posts/2026-12-08-eudiplo-support/support-care-cycle.svg)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/support-care-cycle.svg" width="70%" showCaption="true" alt="The Support & Care cycle: your company, Support & Care and the supported open-source projects">}}
 
 We are also planning, in collaboration with the federal government, the federal states and public IT departments, to
 provide audited and hardened container images via [container.gov.de](https://container.gov.de/), a container platform
@@ -107,7 +107,7 @@ wallet:
 3. **The Pearls (luxury hotel):** You book a room and verify your identity via the wallet; the hotel can also issue its
    own credential to the wallet (verification and issuance).
 
-[![EUDI Wallet Demos: Demo Government, Neon Nights and The Pearls](/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png)](https://eudi.solutions/)
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png" width="100%" showCaption="true" alt="EUDI Wallet Demos: Demo Government, Neon Nights and The Pearls">}}
 
 ## Why we back the open project
 
