@@ -9,7 +9,7 @@ categories: [Open Elements, Open-Source, Digital Trust, EUDIPLO]
 preview_image: "/posts/preview-images/wallet-green.svg"
 ---
 
-Open Elements is one of the first European companies to commit to the open EUDIPLO project and to provide professional
+Open Elements is one of the first European companies to commit to the open-source EUDIPLO project and to provide professional
 services for it. The project is an open-source middleware that implements the European Digital Identity Wallet (EUDI),
 as set out in the eIDAS 2.0 Regulation (EU 2024/1183), on the server side.
 
