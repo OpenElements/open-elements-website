@@ -61,7 +61,7 @@ Bei EUDIPLO geht es um zwei zentrale Aufgaben:
 - **Nachweise ausstellen (Issuance):** Mit einem Aufruf kann eine Organisation selbst Nachweise in die Wallet
   ausstellen, etwa einen Mitarbeiterausweis oder ein Zertifikat.
 
-{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudiplo-architecture-de.svg" width="100%" showCaption="true" alt="Architektur: Die EUDI-Wallet kommuniziert verschlüsselt per OID4VCI/OID4VP mit EUDIPLO, das per HTTP-API mit eurer Unternehmensanwendung verbunden ist">}}
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudiplo-architecture-de.svg" width="100%" showCaption="true" alt="EUDIPLO-Architektur: von der EUDI-Wallet bis zu eurer Unternehmensanwendung">}}
 
 Die Informationen der Kommunikation mit und aus der Wallet werden im Sinne des Datenschutzes verschlüsselt und nur auf
 eigenen Servern entschlüsselt. Daten werden ohne die Erhebung etwaiger Analytics nach einer einstellbaren Frist

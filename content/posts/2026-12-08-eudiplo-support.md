@@ -61,7 +61,7 @@ EUDIPLO has two key tasks:
 - **Issuance:** With a single call, an organisation can issue its own credentials to the wallet, such as an employee ID
   card or a certificate.
 
-{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudiplo-architecture-en.svg" width="100%" showCaption="true" alt="Architecture: the EUDI wallet talks to EUDIPLO via encrypted OID4VCI/OID4VP, and EUDIPLO connects to the enterprise service via an HTTP API">}}
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudiplo-architecture-en.svg" width="100%" showCaption="true" alt="EUDIPLO architecture: from the EUDI wallet to your enterprise service">}}
 
 Information relating to communications with and from the wallet is encrypted in accordance with data protection
 regulations and is only decrypted on your own servers. Data is deleted after a configurable period, without any
