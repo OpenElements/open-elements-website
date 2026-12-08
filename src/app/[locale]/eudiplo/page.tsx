@@ -263,11 +263,12 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
           </ul>
           <div className="flex basis-full justify-center">
             <Image
-              src={`${ASSETS}/eudiplo-flow.png`}
+              src={`${ASSETS}/digital-identity-verification-cloud.svg`}
               alt=""
               aria-hidden="true"
-              width={490}
-              height={240}
+              width={2730}
+              height={1312}
+              unoptimized
               sizes="(min-width: 900px) 900px, 100vw"
               className="block h-auto w-full max-w-[900px]"
             />
@@ -480,11 +481,12 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
           <div className="flex min-w-0 grow basis-[420px] justify-center">
             <div className="w-full max-w-[560px] rounded-[20px] bg-white p-3">
               <Image
-                src={`${ASSETS}/why-support.png`}
+                src={`${ASSETS}/app-integration.svg`}
                 alt=""
                 aria-hidden="true"
-                width={556}
-                height={416}
+                width={3334}
+                height={2500}
+                unoptimized
                 sizes="(min-width: 640px) 560px, 100vw"
                 className="block h-auto w-full rounded-xl"
               />

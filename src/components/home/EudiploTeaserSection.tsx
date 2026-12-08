@@ -36,11 +36,12 @@ export default function EudiploTeaserSection() {
         <div className="flex flex-[1_1_260px] justify-center">
           <div className="flex size-60 items-center justify-center overflow-hidden rounded-full bg-white sm:size-75">
             <Image
-              src="/illustrations/landing-page/eudiplo-teaser-illustration.png"
+              src="/illustrations/landing-page/connected-community-europe.svg"
               alt=""
               aria-hidden="true"
-              width={556}
-              height={416}
+              width={3334}
+              height={2500}
+              unoptimized
               className="w-52.5 h-auto sm:w-65"
             />
           </div>
