@@ -107,7 +107,7 @@ wallet:
 3. **The Pearls (luxury hotel):** You book a room and verify your identity via the wallet; the hotel can also issue its
    own credential to the wallet (verification and issuance).
 
-{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png" width="100%" showCaption="true" alt="EUDI Wallet Demos: Demo Government, Neon Nights and The Pearls">}}
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png" width="100%" showCaption="false" alt="EUDI Wallet Demos: Demo Government, Neon Nights and The Pearls">}}
 
 {{< button href="https://eudi.solutions/" label="Try it now" >}}
 

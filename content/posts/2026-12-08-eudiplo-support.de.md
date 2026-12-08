@@ -106,7 +106,7 @@ kompatibel sind:
 3. **The Pearls (Luxushotel):** Man bucht ein Zimmer und weist sich dabei per Wallet aus; das Hotel kann zusätzlich
    selbst einen Nachweis in die Wallet ausstellen (Verifikation und Ausstellung).
 
-{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png" width="100%" showCaption="true" alt="EUDI Wallet Demos: Demo Government, Neon Nights und The Pearls">}}
+{{< centered-image src="/posts/2026-12-08-eudiplo-support/eudi-wallet-demos.png" width="100%" showCaption="false" alt="EUDI Wallet Demos: Demo Government, Neon Nights und The Pearls">}}
 
 {{< button href="https://eudi.solutions/" label="Jetzt ausprobieren" >}}
 
