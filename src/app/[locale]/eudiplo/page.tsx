@@ -158,9 +158,9 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
               {t('hero.intro')}
             </p>
             <div className="flex flex-wrap gap-4">
-              <a href="#contact" className={pillPrimary}>
+              <Link href="/contact" className={pillPrimary}>
                 {t('hero.ctaPrimary')}
-              </a>
+              </Link>
               <ExternalLink
                 href={EUDIPLO_URL}
                 className="inline-flex items-center justify-center min-h-11 rounded-full border-2 border-white px-[26px] py-3 text-base font-bold text-white no-underline transition-colors hover:bg-white hover:text-blue">
