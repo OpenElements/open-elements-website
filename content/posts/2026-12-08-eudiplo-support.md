@@ -6,7 +6,7 @@ date: 2026-12-08
 author: hendrik
 excerpt: "Open Elements is one of the first European service providers to offer professional support for EUDIPLO – the open-source middleware that implements the European Digital Identity Wallet (EUDI) on the server side."
 categories: [Open Elements, Open-Source, Digital Trust, EUDIPLO]
-preview_image: "/posts/preview-images/security-blue.svg"
+preview_image: "/posts/preview-images/wallet-green.svg"
 ---
 
 Open Elements is one of the first European companies to commit to the open EUDIPLO project and to provide professional
