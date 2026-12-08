@@ -123,4 +123,4 @@ project through professional maintenance rather than relying on our own (proprie
 We actively contribute to the project and ensure that it runs reliably in your organisation.
 
 **Would you like to find out more about our work in the fields of open source and digital trust?
-[Get in touch](/contact) or [subscribe to our German newsletter](/newsletter).**
+[Get in touch](/contact) or [subscribe to our German newsletter](/de/newsletter).**
