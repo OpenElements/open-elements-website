@@ -59,7 +59,7 @@
         "issuance": "<strong>Issuing and requesting</strong> credentials, including requests during issuance",
         "conformance": "<strong>OIDF conformance tests</strong> for OID4VCI and OID4VP",
         "docker": "<strong>Runs via Docker</strong> in your own infrastructure",
-        "license": "<strong>Apache 2.0</strong>, originally developed at <sprind>SPRIND</sprind>, now a project of the Linux Foundation (<lfdt>LF Decentralized Trust</lfdt>)"
+        "license": "<strong>Apache 2.0</strong>, originally developed at <sprind>SPRIN-D</sprind>, now a project of the Linux Foundation (<lfdt>LF Decentralized Trust</lfdt>)"
       }
     },
     "architecture": {

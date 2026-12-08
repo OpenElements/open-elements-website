@@ -59,7 +59,7 @@
         "issuance": "<strong>Ausstellen und Abfragen</strong> von Nachweisen, auch Abfragen während der Ausstellung",
         "conformance": "<strong>OIDF-Konformitätstests</strong> für OID4VCI und OID4VP",
         "docker": "<strong>Betrieb per Docker</strong> in eurer eigenen Infrastruktur",
-        "license": "<strong>Apache 2.0</strong>, ursprünglich bei <sprind>SPRIND</sprind> entwickelt, heute ein Projekt der Linux Foundation (<lfdt>LF Decentralized Trust</lfdt>)"
+        "license": "<strong>Apache 2.0</strong>, ursprünglich bei <sprind>SPRIN-D</sprind> entwickelt, heute ein Projekt der Linux Foundation (<lfdt>LF Decentralized Trust</lfdt>)"
       }
     },
     "architecture": {

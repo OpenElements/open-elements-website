@@ -15,11 +15,10 @@ const EUDIPLO_URL = 'https://eudiplo.dev';
 const EUDIPLO_GITHUB_URL = 'https://github.com/EUDIPLO/eudiplo';
 const PARADYM_URL = 'https://paradym.id/products/paradym-mobile-wallet';
 const GOVSTACK_URL = 'https://www.govstack.global';
-const DEMO_OVERVIEW_URL = 'http://ctd4h23awacebqodgtacgiqo.2.31.72.55.sslip.io';
-const DEMO_GOV_URL = 'https://demo-gov-issuer.playground.open-elements.cloud';
-const DEMO_NEON_URL =
-  'https://urban-entertainment.playground.open-elements.cloud';
-const DEMO_PEARLS_URL = 'https://the-pearls.playground.open-elements.cloud';
+const DEMO_OVERVIEW_URL = 'https://eudi.solutions';
+const DEMO_GOV_URL = 'https://gov.eudi.solutions';
+const DEMO_NEON_URL = 'https://neon-nights.eudi.solutions';
+const DEMO_PEARLS_URL = 'https://pearls.eudi.solutions';
 
 const TECH_TAGS = [
   'OID4VCI',
