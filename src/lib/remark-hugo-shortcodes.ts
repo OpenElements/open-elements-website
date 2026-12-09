@@ -70,6 +70,16 @@ class ShortcodeRegistry {
       return `<div style="text-align: center; margin: 2rem 0;">${imageHtml}${captionHtml}</div>`;
     });
 
+    // Centered call-to-action button, e.g.
+    // {{< button href="https://example.com/" label="Try it now" >}}
+    // `not-prose` keeps the typography plugin from restyling it as a text link.
+    this.register('button', attrs => {
+      const href = this.escapeHtml(attrs.href || '');
+      const label = this.escapeHtml(attrs.label || attrs._content || '');
+
+      return `<div class="not-prose" style="text-align: center; margin: 2rem 0;"><a href="${href}" class="inline-flex shrink-0 items-center justify-center gap-3 px-6 py-3.5 text-lg font-bold text-white text-center bg-sky rounded-full transition-all duration-150 ease-in-out hover:bg-sky-200 hover:shadow-lg no-underline">${label}</a></div>`;
+    });
+
     // Relative reference shortcode
     this.register('relref', attrs => {
       // Extract path from first attribute or 'path' key
