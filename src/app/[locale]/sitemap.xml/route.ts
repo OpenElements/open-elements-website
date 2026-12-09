@@ -9,7 +9,6 @@ function getStaticRoutes(locale: string): string[] {
     'about',
     'contact',
     'impressum',
-    'newsletter',
     'posts',
     'support-care',
     'support-care-maven',
@@ -19,8 +18,10 @@ function getStaticRoutes(locale: string): string[] {
     'updates/hiero',
   ];
 
+  // The newsletter is German-only: content/newsletter has no English page,
+  // so /newsletter 404s for the default locale.
   if (locale === 'de') {
-    routes.push('newsletter-archive');
+    routes.push('newsletter', 'newsletter-archive');
   }
 
   return routes;

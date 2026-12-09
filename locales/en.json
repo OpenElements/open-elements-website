@@ -34,109 +34,135 @@
   "supportCareJava": "Java",
   "supportCareEudiplo": "EUDIPLO",
   "eudiplo": {
-    "metaTitle": "Support & Care for EUDIPLO - Open Elements",
-    "metaDescription": "Support, integration and further development for EUDIPLO, the open source middleware for connecting EUDI wallets – straight from active contributors to the project.",
+    "metaTitle": "Support & Care for EUDIPLO – Open Elements",
+    "metaDescription": "Support, integration and further development for EUDIPLO, the open-source middleware for connecting EUDI Wallets – straight from active contributors to the project.",
     "hero": {
       "badge": "Support & Care for EUDIPLO",
-      "title": "Connect EUDI wallets – open, and with backup.",
-      "intro": "EUDIPLO is the open source middleware that public authorities and companies use to issue digital credentials to EUDI wallets and to request them from there. We actively contribute to the project and make sure it runs reliably in your operations.",
-      "ctaPrimary": "Schedule a call",
-      "ctaProject": "Visit the project"
+      "title": "Connect to EUDI Wallets – open, and with backing.",
+      "intro": "EUDIPLO is the open-source middleware that lets public authorities and companies issue digital credentials to EUDI Wallets and request them back. We actively contribute to the project and make sure it runs reliably in your production.",
+      "ctaPrimary": "Book a call",
+      "ctaProject": "Visit the project",
+      "ctaDemos": "See the live demos ↓"
     },
     "banner": {
       "label": "Part of Support & Care",
       "logoAlt": "Support & Care by Open Elements",
-      "text": "<strong>Support & Care is now also available for EUDIPLO.</strong> This is how we guarantee sustainable and open maintenance and further development of EUDIPLO – in the project itself, not in a fork of our own.",
+      "text": "<strong>Support & Care is now available for EUDIPLO.</strong> This is how we ensure sustainable, open maintenance and development of EUDIPLO – in the project itself, not in a private fork.",
       "link": "More about Support & Care →"
     },
     "about": {
       "title": "What is EUDIPLO?",
-      "intro": "EUDIPLO sits between your backend and the wallets. Your system talks to a single, consistent HTTP API, and EUDIPLO takes care of protocols and cryptography. You focus on your business logic, not on standards.",
+      "intro": "EUDIPLO sits between your backend and the wallets. Your system talks to one unified HTTP API, and EUDIPLO handles the protocols and cryptography. You focus on your business logic, not on standards.",
       "moreLink": "More on eudiplo.dev →",
       "githubLink": "Code on GitHub →",
       "features": {
-        "issuance": "<strong>Issuance and presentation</strong> of credentials, including presentation during issuance",
+        "issuance": "<strong>Issuing and requesting</strong> credentials, including requests during issuance",
         "conformance": "<strong>OIDF conformance tests</strong> for OID4VCI and OID4VP",
-        "docker": "<strong>Runs on Docker</strong> in your own infrastructure",
-        "license": "<strong>Apache 2.0</strong>, originally developed at <sprind>SPRIND</sprind>, now a Linux Foundation project (<lfdt>LF Decentralized Trust</lfdt>)"
+        "docker": "<strong>Runs via Docker</strong> in your own infrastructure",
+        "license": "<strong>Apache 2.0</strong>, originally developed at <openwalletfoundation>Open Wallet Foundation</openwalletfoundation>, now a project of the Linux Foundation (<lfdt>LF Decentralized Trust</lfdt>)"
       }
     },
     "architecture": {
       "label": "Architecture with EUDIPLO",
       "title": "How it fits together",
-      "walletTitle": "EUDI wallet",
-      "walletDesc": "on your users' smartphones",
+      "walletTitle": "EUDI-Wallet",
+      "walletDesc": "on your users’ smartphones",
       "walletProtocol": "OID4VCI · OID4VP",
       "walletTransport": "encrypted",
       "infraLabel": "Your infrastructure",
       "badge": "Support & Care",
       "eudiploTitle": "EUDIPLO",
       "eudiploDesc": "Protocols, cryptography and credential verification. Keys stay in your HSM.",
-      "apiProtocol": "HTTP API",
+      "apiProtocol": "HTTP-API",
       "apiTransport": "JSON via webhook",
       "serviceTitle": "Your enterprise service",
-      "serviceDesc": "Backend or business application. Receives a clear result instead of protocol details.",
+      "serviceDesc": "Your backend or line-of-business system. Gets a clear result instead of protocol details.",
       "trustTitle": "Trust ecosystem",
-      "trustDesc": "EUDIPLO checks issuers against trusted lists, detects revoked credentials and uses the certificates from the registrar for your services.",
-      "privacy": "The wallet's response is only decrypted on your server. Personal data stays with you – no cloud service in between."
+      "trustDesc": "EUDIPLO checks issuers against trusted lists, detects revoked credentials and uses the registrar’s certificates for your services.",
+      "privacy": "The wallet’s response is only decrypted on your server. Personal data stays with you, with no cloud service in between."
+    },
+    "demos": {
+      "label": "Live demos",
+      "badge": "TRY IT LIVE",
+      "title": "One wallet, three industries.",
+      "intro": "We built three demos on EUDIPLO. They show what EUDI Wallet integration feels like in practice – from issuing an ID to checking someone’s age.",
+      "open": "Open demo ↗",
+      "gov": {
+        "label": "01 · The starting point",
+        "title": "Demo Government",
+        "desc": "A fictional authority issues a test ID into your wallet. Every other demo starts from here."
+      },
+      "neon": {
+        "label": "02 · AGE VERIFICATION",
+        "title": "NEON NIGHTS",
+        "desc": "A Berlin club learns only “over 18” when you buy a ticket – nothing else."
+      },
+      "pearls": {
+        "label": "03 · Both directions",
+        "title": "<em>The</em> Pearls",
+        "desc": "A hotel takes guest details from the wallet and issues the booking back into it."
+      },
+      "footer": "To try them, you need an EUDI Wallet on your phone, for example the <paradym>Paradym Mobile Wallet</paradym>. All data is test data.",
+      "walkthrough": "Walk through a demo with us →",
+      "overview": "All demos at a glance ↗"
     },
     "whySupport": {
       "title": "Why support?",
-      "text": "EUDI wallets are coming, and with them the obligation for many public authorities and regulated companies to accept them. Open source gives you independence. But for production use, you need someone who reliably helps when something gets stuck and who keeps developing the project alongside you."
+      "text": "EUDI Wallets are coming, and with them the obligation for many authorities and regulated companies to accept them. Open source gives you independence. For production use, though, you need someone who reliably helps when something gets stuck and who keeps developing the project."
     },
     "offer": {
       "title": "What we offer",
       "support": {
         "title": "Technical support",
-        "desc": "Helpdesk in German and English with guaranteed response times, directly with developers who work on the code."
+        "desc": "Helpdesk in English and German with defined response times, directly with developers who work on the code."
       },
       "integration": {
-        "title": "Adoption and integration",
-        "desc": "We help with configuration, credential design, connecting your backend and testing with the wallets."
+        "title": "Rollout and integration",
+        "desc": "We help with configuration, credential design, connecting your backend and testing against wallets."
       },
       "development": {
         "title": "Further development",
-        "desc": "We develop the features and fixes you need on your behalf. They flow back into the project, so you don't have to maintain a fork of your own."
+        "desc": "We build the features and fixes you need. They go back into the project, so you never maintain your own fork."
       },
       "security": {
         "title": "Security and CRA",
-        "desc": "Vulnerability monitoring, updates, SBOM and documentation – backed by our experience from Support & Care and the ORC Working Group. In the future, we will provide and maintain the official hardened container images for EUDIPLO via <link>container.gov.de</link>."
+        "desc": "Vulnerability monitoring, updates, SBOM and documentation – backed by our experience from Support & Care and the ORC Working Group. Going forward, we will provide and maintain the official hardened container images for EUDIPLO on <link>container.gov.de</link>."
       },
-      "hosting": "<strong>EUDIPLO runs on your infrastructure.</strong> Need hosting? <contact>Talk to us</contact> – we are currently evaluating an offering with a partner."
+      "hosting": "<strong>EUDIPLO runs on your side.</strong> Need hosting? <contact>Talk to us</contact> – we are currently evaluating an offering with a partner."
     },
     "whyUs": {
       "title": "Why Open Elements?",
       "contributors": {
         "title": "We work on the code.",
-        "desc": "We are active contributors to EUDIPLO. Your requests reach people who know the project."
+        "desc": "We are active EUDIPLO contributors. Your requests reach people who know the project."
       },
       "standards": {
         "title": "Standards, not lock-in.",
-        "desc": "Many vendors have their own wallet or integration and add proprietary features. It then often becomes unclear what is standard and what is vendor lock-in. We rely on the open standard and on EUDIPLO – without a competing product of our own."
+        "desc": "Many vendors have their own wallet or connector and add proprietary extras. It then often becomes unclear what is standard and what is vendor lock-in. We build on the open standard and on EUDIPLO – with no competing product of our own."
       },
       "governance": {
         "title": "Governance experience.",
-        "desc": "EUDIPLO is a Linux Foundation project, specifically part of LF Decentralized Trust. There, as Vice Chair of the Technical Advisory Council, we help shape the technical direction."
+        "desc": "EUDIPLO is a Linux Foundation project, hosted by LF Decentralized Trust, where we help shape the technical direction as Vice Chair of the Technical Advisory Council. We also contribute to working groups at <govstack>GovStack</govstack>, the international initiative for reusable building blocks of digital government."
       },
       "openSource": {
-        "title": "Open source made right.",
-        "desc": "With Support & Care, we have been maintaining critical open source components for years. We are bringing this model to EUDIPLO."
+        "title": "Open source done right.",
+        "desc": "With Support & Care, we have maintained critical open-source components for years. We bring that model to EUDIPLO."
       }
     },
     "steps": {
-      "title": "How we get started",
+      "title": "How we start",
       "stepLabel": "Step {number}",
       "intro": {
-        "title": "Initial call",
-        "desc": "You tell us about your plans and your environment."
+        "title": "First call",
+        "desc": "Tell us about your project and your environment."
       },
       "scope": {
-        "title": "Tailoring",
-        "desc": "Together we define the support scope, response times and development topics."
+        "title": "Scoping",
+        "desc": "Together we define support scope, response times and development topics."
       },
       "start": {
         "title": "Kick-off",
-        "desc": "You get access to the helpdesk and a dedicated contact person."
+        "desc": "You get helpdesk access and a dedicated contact."
       }
     },
     "faq": {
@@ -147,20 +173,20 @@
       },
       "hosting": {
         "q": "Do you host EUDIPLO for us?",
-        "a": "Not at the moment. You run EUDIPLO yourselves, and we support you. We are currently evaluating a hosted offering together with a partner. If you need hosting, talk to us – we'll work out together what fits your needs."
+        "a": "Not at the moment. You run EUDIPLO yourselves, and we support you. We are currently evaluating a hosted offering with a partner. If you need hosting, talk to us – together we will find what fits your needs."
       },
       "fork": {
         "q": "Do we have to maintain a fork?",
-        "a": "No. Whatever we develop for you, we contribute to the project."
+        "a": "No. What we build for you, we contribute to the project."
       },
       "languages": {
-        "q": "In which languages is support available?",
-        "a": "German and English."
+        "q": "Which languages do you support?",
+        "a": "English and German."
       }
     },
     "cta": {
-      "title": "Let's talk about your EUDI wallet integration.",
-      "button": "Book an appointment"
+      "title": "Let’s talk about your EUDI Wallet integration.",
+      "button": "Book appointment"
     }
   },
   "dltLecture": {
@@ -214,43 +240,47 @@
     },
     "business": {
       "title": "What we do.",
-      "intro": "Three business areas, one shared idea: each strengthens the others, and together they advance transparency, open source, and sustainable digitalization.",
+      "intro": "Three business areas, one shared idea: each strengthens the others, and together they advance transparency, open source and sustainable digitalisation.",
       "areas": {
         "supportCare": {
+          "kicker": "01 · Support & Care",
           "headline": "We maintain the open source your stack runs on.",
-          "body": "We don't just use open source — we maintain it. As the maintainers behind base components like Maven, JUnit, Log4j and Temurin, we are the contractual partner for the security, long-term maintenance and CRA compliance of the code your stack depends on.",
-          "category": "Java base components",
-          "bullets": [
+          "body": "As maintainers behind core components such as Maven, JUnit, Log4j and Temurin, we are your contractual partner for security, long-term maintenance and CRA compliance.",
+          "tags": [
             "Security updates & LTS",
-            "CRA compliance",
-            "Direct line to the maintainers"
+            "CRA compliance"
           ],
-          "cta": "More about Support & Care",
-          "imageAlt": "Support specialist with a chat symbol"
+          "newTag": "New: also for EUDIPLO"
         },
         "digitalTrust": {
+          "kicker": "02 · Digital Trust",
           "headline": "Trust you can verify.",
-          "body": "We build the open infrastructure for digital trust: we are maintainers of the open-source Hiero distributed ledger Technology (DLT) under the Linux Foundation and develop a solution for issuing and verifying tamper-proof digital credentials.",
-          "category": "Digital trust",
-          "bullets": [
+          "body": "We build the open infrastructure for digital trust: we actively work on the open-source distributed ledger Hiero and on EUDIPLO, the open-source middleware for EUDI Wallets. For EUDIPLO, we offer professional support and further development.",
+          "tags": [
             "Verifiable credentials",
-            "Hiero distributed ledger",
-            "Open infrastructure"
+            "EUDI Wallet integration",
+            "Hiero distributed ledger"
           ],
-          "imageAlt": "Networked people as digital identities"
+          "badge": "NEW: EUDIPLO",
+          "link": "More about Support & Care for EUDIPLO →"
         },
         "labs": {
+          "kicker": "03 · Labs",
           "headline": "Software for the next generation of digital applications.",
-          "body": "In the labs, we develop technological foundations for decentralized infrastructure, sustainable systems, and modern digital tools.",
-          "category": "Self-sovereign identity",
-          "bullets": [
+          "body": "In our Labs we develop the technological foundations for decentralised infrastructure, sustainable systems and modern digital tools.",
+          "tags": [
             "Open-source development",
-            "Interoperability",
-            "Innovative systems"
-          ],
-          "cta": "More about OpenElements Labs",
-          "imageAlt": "Rocket symbolizing new technologies"
+            "Interoperability"
+          ]
         }
+      },
+      "teaser": {
+        "label": "EUDIPLO Support",
+        "badge": "NEW: SUPPORT & CARE FOR EUDIPLO",
+        "title": "Ready for EUDI Wallets – without vendor lock-in.",
+        "body": "EUDIPLO connects your backend to EUDI Wallets through one unified API. With Support & Care, we offer maintenance, support and further development as active contributors – straight from the people working on the code.",
+        "cta": "Learn more",
+        "demos": "Try the live demos →"
       }
     },
     "metrics": {

@@ -34,14 +34,15 @@
   "supportCareJava": "Java",
   "supportCareEudiplo": "EUDIPLO",
   "eudiplo": {
-    "metaTitle": "Support & Care für EUDIPLO - Open Elements",
+    "metaTitle": "Support & Care für EUDIPLO – Open Elements",
     "metaDescription": "Support, Integration und Weiterentwicklung für EUDIPLO, die Open-Source-Middleware zur Anbindung von EUDI-Wallets – direkt von aktiven Mitwirkenden des Projekts.",
     "hero": {
       "badge": "Support & Care für EUDIPLO",
       "title": "EUDI-Wallets anbinden – offen und mit Rückendeckung.",
       "intro": "EUDIPLO ist die Open-Source-Middleware, mit der Behörden und Unternehmen digitale Nachweise an EUDI-Wallets ausstellen und von dort abfragen. Wir arbeiten aktiv am Projekt mit und sorgen dafür, dass es bei euch im Betrieb zuverlässig läuft.",
       "ctaPrimary": "Gespräch vereinbaren",
-      "ctaProject": "Zum Projekt"
+      "ctaProject": "Zum Projekt",
+      "ctaDemos": "Live-Demos ansehen ↓"
     },
     "banner": {
       "label": "Teil von Support & Care",
@@ -58,7 +59,7 @@
         "issuance": "<strong>Ausstellen und Abfragen</strong> von Nachweisen, auch Abfragen während der Ausstellung",
         "conformance": "<strong>OIDF-Konformitätstests</strong> für OID4VCI und OID4VP",
         "docker": "<strong>Betrieb per Docker</strong> in eurer eigenen Infrastruktur",
-        "license": "<strong>Apache 2.0</strong>, ursprünglich bei <sprind>SPRIND</sprind> entwickelt, heute ein Projekt der Linux Foundation (<lfdt>LF Decentralized Trust</lfdt>)"
+        "license": "<strong>Apache 2.0</strong>, ursprünglich bei <openwalletfoundation>Open Wallet Foundation</openwalletfoundation> entwickelt, heute ein Projekt der Linux Foundation (<lfdt>LF Decentralized Trust</lfdt>)"
       }
     },
     "architecture": {
@@ -79,6 +80,31 @@
       "trustTitle": "Trust-Ökosystem",
       "trustDesc": "EUDIPLO prüft Aussteller gegen Vertrauenslisten, erkennt widerrufene Nachweise und nutzt die Zertifikate aus dem Registrar für eure Dienste.",
       "privacy": "Die Antwort der Wallet wird erst auf eurem Server entschlüsselt. Persönliche Daten bleiben bei euch, kein Cloud-Dienst dazwischen."
+    },
+    "demos": {
+      "label": "Live-Demos",
+      "badge": "LIVE AUSPROBIEREN",
+      "title": "Eine Wallet, drei Branchen.",
+      "intro": "Wir haben drei Demos auf Basis von EUDIPLO gebaut. Sie zeigen, wie sich die Anbindung an EUDI-Wallets in der Praxis anfühlt – vom Ausstellen eines Ausweises bis zur Altersprüfung.",
+      "open": "Demo öffnen ↗",
+      "gov": {
+        "label": "01 · Der Startpunkt",
+        "title": "Demo Government",
+        "desc": "Eine fiktive Behörde stellt einen Test-Ausweis in die Wallet aus. Damit startet ihr jede weitere Demo."
+      },
+      "neon": {
+        "label": "02 · ALTERSPRÜFUNG",
+        "title": "NEON NIGHTS",
+        "desc": "Ein Berliner Club erfährt beim Ticketkauf nur „über 18“ – sonst nichts."
+      },
+      "pearls": {
+        "label": "03 · In beide Richtungen",
+        "title": "<em>The</em> Pearls",
+        "desc": "Ein Hotel übernimmt die Gästedaten aus der Wallet und stellt die Buchung zurück in die Wallet aus."
+      },
+      "footer": "Zum Mitmachen braucht ihr eine EUDI-Wallet auf dem Smartphone, zum Beispiel die <paradym>Paradym Mobile Wallet</paradym>. Alle Daten sind Testdaten.",
+      "walkthrough": "Demo gemeinsam durchgehen →",
+      "overview": "Alle Demos im Überblick ↗"
     },
     "whySupport": {
       "title": "Warum Support?",
@@ -116,7 +142,7 @@
       },
       "governance": {
         "title": "Governance-Erfahrung.",
-        "desc": "EUDIPLO ist ein Projekt der Linux Foundation, genauer der LF Decentralized Trust. Dort gestalten wir als Vice Chair des Technical Advisory Council die technische Ausrichtung mit."
+        "desc": "EUDIPLO ist ein Projekt der Linux Foundation, genauer der LF Decentralized Trust. Dort gestalten wir als Vice Chair des Technical Advisory Council die technische Ausrichtung mit. Außerdem arbeiten wir in Arbeitsgruppen von <govstack>GovStack</govstack> mit, der internationalen Initiative für wiederverwendbare Bausteine digitaler Verwaltung."
       },
       "openSource": {
         "title": "Open Source, aber richtig.",
@@ -214,43 +240,47 @@
     },
     "business": {
       "title": "Was wir tun.",
-      "intro": "Drei Geschäftsbereiche, gleich gedacht: Jeder stärkt sich, alle drei verstärken Transparenz, Open Source und nachhaltige Digitalisierung.",
+      "intro": "Drei Geschäftsbereiche, ein gemeinsamer Gedanke: Jeder stärkt die anderen, zusammen bringen sie Transparenz, Open Source und nachhaltige Digitalisierung voran.",
       "areas": {
         "supportCare": {
+          "kicker": "01 · Support & Care",
           "headline": "Wir pflegen die Open Source, auf der euer Stack läuft.",
-          "body": "Wir nutzen Open Source nicht nur — wir pflegen sie. Als Maintainer hinter Basiskomponenten wie Maven, JUnit, Log4j und Temurin sind wir der vertragliche Ansprechpartner für Sicherheit, langfristige Wartung und CRA-Konformität des Codes, auf dem euer Stack aufbaut.",
-          "category": "Java-Basiskomponenten",
-          "bullets": [
+          "body": "Als Maintainer hinter Basiskomponenten wie Maven, JUnit, Log4j und Temurin sind wir der vertragliche Ansprechpartner für Sicherheit, langfristige Wartung und CRA-Konformität.",
+          "tags": [
             "Sicherheits-Updates & LTS",
-            "CRA-Konformität",
-            "Direkt von den Maintainern"
+            "CRA-Konformität"
           ],
-          "cta": "Mehr über Support & Care",
-          "imageAlt": "Support-Mitarbeiterin mit Chat-Symbol"
+          "newTag": "Neu: auch für EUDIPLO"
         },
         "digitalTrust": {
+          "kicker": "02 · Digital Trust",
           "headline": "Vertrauen, das sich überprüfen lässt.",
-          "body": "Wir bauen die offene Infrastruktur für digitales Vertrauen: Wir arbeiten aktiv an der quelloffene Distributed Ledger Technologie (DLT) Hiero unter der Linux Foundation und entwickeln eine Lösung, um fälschungssichere digitale Nachweise auszustellen und zu prüfen.",
-          "category": "Digitales Vertrauen",
-          "bullets": [
+          "body": "Wir bauen die offene Infrastruktur für digitales Vertrauen: Wir arbeiten aktiv an der quelloffenen Distributed Ledger Technologie Hiero und an EUDIPLO, der Open-Source-Middleware für EUDI-Wallets. Für EUDIPLO bieten wir professionellen Support und Weiterentwicklung an.",
+          "tags": [
             "Verifizierbare Nachweise",
-            "Distributed Ledger Hiero",
-            "Offene Infrastruktur"
+            "EUDI-Wallet-Anbindung",
+            "Distributed Ledger Hiero"
           ],
-          "imageAlt": "Vernetzte Personen als digitale Identitäten"
+          "badge": "NEU: EUDIPLO",
+          "link": "Mehr über Support & Care für EUDIPLO →"
         },
         "labs": {
+          "kicker": "03 · Labs",
           "headline": "Software für die nächste Generation digitaler Anwendungen.",
           "body": "In den Labs entwickeln wir technologische Grundlagen für dezentrale Infrastrukturen, nachhaltige Systeme und moderne digitale Werkzeuge.",
-          "category": "Self-Sovereign Identity",
-          "bullets": [
+          "tags": [
             "Open-Source-Entwicklung",
-            "Interoperabilität",
-            "Innovative Systeme"
-          ],
-          "cta": "Mehr über OpenElements Labs",
-          "imageAlt": "Rakete als Symbol für neue Technologien"
+            "Interoperabilität"
+          ]
         }
+      },
+      "teaser": {
+        "label": "EUDIPLO Support",
+        "badge": "NEU: SUPPORT & CARE FÜR EUDIPLO",
+        "title": "Bereit für EUDI-Wallets – ohne Herstellerbindung.",
+        "body": "EUDIPLO verbindet euer Backend über eine einheitliche API mit den EUDI-Wallets. Mit Support & Care bieten wir als aktive Contributor Pflege, Support und Weiterentwicklung direkt von den Leuten, die am Code arbeiten.",
+        "cta": "Mehr erfahren",
+        "demos": "Live-Demos ausprobieren →"
       }
     },
     "metrics": {

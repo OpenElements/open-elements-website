@@ -9,8 +9,11 @@ const expected = {
     legacyPath: '/support-care-eudiplo',
     url: /^(?!.*\/de\/).*\/eudiplo\/?$/,
     javaUrl: /^(?!.*\/de\/).*\/support-care\/?$/,
-    title: 'Connect EUDI wallets – open, and with backup.',
+    title: 'Connect to EUDI Wallets – open, and with backing.',
     faq: 'Does EUDIPLO cost anything?',
+    demos: 'One wallet, three industries.',
+    bookCall: 'Book a call',
+    contactUrl: /^(?!.*\/de\/).*\/contact\/?$/,
   },
   de: {
     home: '/de/',
@@ -20,6 +23,9 @@ const expected = {
     javaUrl: /\/de\/support-care\/?$/,
     title: 'EUDI-Wallets anbinden – offen und mit Rückendeckung.',
     faq: 'Kostet EUDIPLO etwas?',
+    demos: 'Eine Wallet, drei Branchen.',
+    bookCall: 'Gespräch vereinbaren',
+    contactUrl: /\/de\/contact\/?$/,
   },
 } as const;
 
@@ -36,6 +42,9 @@ test.describe('Support & Care EUDIPLO page', () => {
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(e.title);
       await expect(
         page.getByRole('heading', { level: 3, name: e.faq }),
+      ).toBeVisible();
+      await expect(
+        page.getByRole('heading', { level: 2, name: e.demos }),
       ).toBeVisible();
       await expect(
         page.locator('main a[href="https://github.com/EUDIPLO/eudiplo"]'),
@@ -92,6 +101,19 @@ test.describe('Support & Care EUDIPLO page', () => {
 
       await expect(page).toHaveURL(e.url);
       await expect(page.getByRole('heading', { level: 1 })).toHaveText(e.title);
+    });
+
+    test(`hero "Book a call" opens the contact page for ${locale}`, async ({
+      page,
+    }) => {
+      await page.goto(e.path);
+
+      await page
+        .locator('main')
+        .getByRole('link', { name: e.bookCall, exact: true })
+        .click();
+
+      await expect(page).toHaveURL(e.contactUrl);
     });
   }
 });

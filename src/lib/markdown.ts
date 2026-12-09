@@ -887,7 +887,12 @@ export async function getPostBySlug(
     const fileContents = fs.readFileSync(fullPath, 'utf8');
     const { data, content } = matter(fileContents);
 
-    const contentHtml = await renderMarkdownToHtml(content);
+    // Authors write locale-neutral internal links (/contact, /posts/...);
+    // prefix them for the rendered locale, e.g. /de/contact on German posts.
+    const contentHtml = localizeInternalLinks(
+      await renderMarkdownToHtml(content),
+      locale,
+    );
 
     return {
       slug: slugPath,
