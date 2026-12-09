@@ -247,8 +247,8 @@ export default async function EudiploPage({ params }: EudiploPageProps) {
                 className="py-[18px] border-b border-[#e8e6dc] text-[17px] leading-normal">
                 {t.rich(`about.features.${key}`, {
                   strong,
-                  sprind: chunks => (
-                    <ExternalLink href="https://www.sprind.org">
+                  openwalletfoundation: chunks => (
+                    <ExternalLink href="https://openwallet.foundation/">
                       {chunks}
                     </ExternalLink>
                   ),
