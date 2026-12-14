@@ -2,7 +2,7 @@
 outdated: false
 showInBlog: true
 title: "The Diplomatic Layer Between Your Backend and the EUDI Wallet"
-date: 2026-12-08
+date: 2026-12-14
 author: azeez
 excerpt: "By the end of 2027, banks, telecoms and large online platforms must accept the EUDI Wallet. EUDIPLO is open-source middleware that handles OpenID4VCI, OpenID4VP and credential formats for you, so your backend talks to wallets through one plain JSON API while you keep your keys and your data."
 categories: [Open Elements, Open-Source, Digital Trust, Wallets, Credentials]
