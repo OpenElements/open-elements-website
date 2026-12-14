@@ -2,7 +2,6 @@
 outdated: false
 showInBlog: true
 title: "The Diplomatic Layer Between Your Backend and the EUDI Wallet"
-slug: 
 date: 2026-12-08
 author: azeez
 excerpt: "By the end of 2027, banks, telecoms and large online platforms must accept the EUDI Wallet. EUDIPLO is open-source middleware that handles OpenID4VCI, OpenID4VP and credential formats for you, so your backend talks to wallets through one plain JSON API while you keep your keys and your data."
@@ -20,7 +19,7 @@ That future has a date attached. eIDAS 2.0 requires every Member State to offer 
 
 Meeting that deadline takes more than adding a QR code to a login page. It means implementing OpenID4VCI and OpenID4VP, SD-JWT VC and mdoc, trust lists, status lists, device binding, and encrypted responses. Then it means keeping up as the specifications move.
 
-From the outside, a wallet age check looks simple: scan a code, tap approve, done. Behind that interaction, however, are 14 protocol steps. Issuing a credential takes 18.
+From the outside, a wallet age check looks simple: scan a code, tap approve, done. Behind that interaction, however, are [14 protocol steps](https://eudiplo.dev/#how). Issuing a credential takes 18.
 
 This article introduces [EUDIPLO](https://eudiplo.dev), the open-source middleware that runs those steps for you: what it is, how it works, the design decisions behind it, and how to get started.
 
@@ -83,7 +82,7 @@ Issuing works the same way. One call to `POST /api/issuer/offer` with the claims
 
 ### What Happens Below the Waterline
 
-That single call to verify an age triggers 14 protocol steps your code never sees. They fall into four stages:
+That single call to verify an age triggers [14 protocol](https://eudiplo.dev/#how) steps your code never sees. They fall into four stages:
 
 1. **Build and sign the request:** A DCQL query from your configuration, signed with your access certificate and a fresh nonce, with your registration certificate attached so the wallet can show who's asking and why.
 2. **Receive the answer:** Encrypted responses only, with the wallet-facing ID kept separate from your session.
@@ -112,17 +111,13 @@ EUDIPLO is software you run, not a service you rent. That has three concrete con
 
 > **The Principle:** One installation should be able to serve many organizations, with the same privacy guarantees for each.
 
-Hosting companies, identity providers, and public IT service centers can run one EUDIPLO installation for many customers. Each tenant has its own keys, certificates, trust lists, configurations, API clients, and retention period:
+Hosting companies, identity providers, and public IT service centers can run one EUDIPLO installation for many customers. Each tenant has its own keys, certificates, trust lists, configurations, API clients, and retention period. For example, three tenants on one installation could look like this:
 
-```json
-{
-  "tenants": [
-    { "id": "shop.example", "keys": "own", "trust_list": "own", "retention": "deleted after 1 hour" },
-    { "id": "bank.example", "keys": "HSM", "retention": "deleted after 24 hours" },
-    { "id": "city.example", "keys": "own", "trust_list": "own", "retention": "anonymized after 7 days" }
-  ]
-}
-```
+| Tenant | Signing keys | Retention (`ttlSeconds` / `cleanupMode`) |
+| --- | --- | --- |
+| shop.example | Its own keys | Deleted after 1 hour (`3600` / `full`) |
+| bank.example | In the bank's HSM | Deleted after 24 hours (`86400` / `full`) |
+| city.example | Its own keys | Anonymized after 7 days (`604800` / `anonymize`) |
 
 This isn't theoretical. [espuni](https://age.dev/Register) runs age verification as a service for online platforms this way.
 
@@ -204,6 +199,8 @@ The dates are set. Services that rely on identity have to be ready to accept the
 
 ## Getting Started
 
+> The demo runs on Docker Compose, so make sure Docker is installed and running first.
+
 On Linux or macOS, install the CLI and start a demo deployment:
 
 ```bash
@@ -231,4 +228,4 @@ EUDIPLO is open source under the Apache 2.0 license, hosted by [LF Decentralized
 
 It's not the only way to integrate with the EUDI Wallet. But it's a way that keeps your data on your servers, your keys in your HSM, and the protocol work off your roadmap.
 
-Try the demos at [eudi.solutions](https://eudi.solutions), read the docs at [docs.eudiplo.dev](https://docs.eudiplo.dev), or join the community on [Discord](https://discord.gg/5Q4bgBQABa). And if you're planning a production integration, [Support & Care for EUDIPLO](https://open-elements.com/eudiplo) offers support, integration, and further development from active contributors to the project.
+Try the demos at [eudi.solutions](https://eudi.solutions), read the docs at [docs.eudiplo.dev](https://docs.eudiplo.dev), or join the community on [Discord](https://discord.gg/5Q4bgBQABa). And if you're planning a production integration, [Support & Care for EUDIPLO](/eudiplo) offers support, integration, and further development from active contributors to the project.
