@@ -1,5 +1,128 @@
 [
   {
+    "month": "NOVEMBER",
+    "year": 2026,
+    "excerpt": "Released JUnit 6.2.0-M1 and 5.14.5, made cancelled test runs stop sooner, added support for all Kotlin inline value types in parameterized tests, and fixed a memory leak in the extension store.",
+    "categories": [
+      {
+        "title": "Releases",
+        "items": [
+          {
+            "text": "JUnit 6.2.0-M1",
+            "link": "https://github.com/junit-team/junit-framework/releases/tag/r6.2.0-M1",
+            "type": "FEATURE"
+          },
+          {
+            "text": "JUnit 5.14.5",
+            "link": "https://github.com/junit-team/junit-framework/releases/tag/r5.14.5",
+            "type": "MAINTENANCE"
+          }
+        ]
+      },
+      {
+        "title": "Security of the Supply Chain",
+        "items": [
+          {
+            "text": "Enable DNSSEC for junit.org",
+            "link": "https://github.com/junit-team/dns/pull/44",
+            "type": "SECURITY"
+          }
+        ]
+      },
+      {
+        "title": "JUnit Framework",
+        "items": [
+          {
+            "text": "Stop cancelled test runs sooner by checking for cancellation between lifecycle methods",
+            "link": "https://github.com/junit-team/junit-framework/pull/6281",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Support all Kotlin inline value types in parameterized tests",
+            "link": "https://github.com/junit-team/junit-framework/pull/6286",
+            "type": "FEATURE"
+          },
+          {
+            "text": "Let test template invocations point to the source of their test data",
+            "link": "https://github.com/junit-team/junit-framework/pull/6322",
+            "type": "FEATURE"
+          },
+          {
+            "text": "Validate the configuration of the fixed parallel execution strategy",
+            "link": "https://github.com/junit-team/junit-framework/pull/6251",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Detect simple deadlocks when updating the extension store instead of hanging",
+            "link": "https://github.com/junit-team/junit-framework/pull/6261",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Fix a memory leak in the extension store",
+            "link": "https://github.com/junit-team/junit-framework/pull/6311",
+            "type": "BUG_FIX"
+          },
+          {
+            "text": "Backport the fix for inherited nested test classes with the same name to 5.14.x",
+            "link": "https://github.com/junit-team/junit-framework/pull/6327",
+            "type": "BUG_FIX"
+          },
+          {
+            "text": "Backport waiting for running dynamic and parameterized tests when their parent fails to 5.14.x",
+            "link": "https://github.com/junit-team/junit-framework/pull/6324",
+            "type": "BUG_FIX"
+          }
+        ]
+      },
+      {
+        "title": "Documentation & Website",
+        "items": [
+          {
+            "text": "Document how to share state with test class constructors in extensions",
+            "link": "https://github.com/junit-team/junit-framework/pull/6307",
+            "type": "DOCUMENTATION"
+          },
+          {
+            "text": "Add guidelines on AI usage to the contribution guide",
+            "link": "https://github.com/junit-team/junit-framework/pull/6254",
+            "type": "DOCUMENTATION"
+          }
+        ]
+      },
+      {
+        "title": "Build & Infrastructure",
+        "items": [
+          {
+            "text": "Keep Checkstyle working when building with JDK 28 early-access builds",
+            "link": "https://github.com/junit-team/junit-framework/pull/6277",
+            "type": "IMPROVEMENT"
+          }
+        ]
+      },
+      {
+        "title": "Maintenance",
+        "items": [
+          {
+            "text": "Extensive automated dependency maintenance across all repositories via Renovate — 263 update PRs reviewed and merged",
+            "type": "MAINTENANCE"
+          }
+        ]
+      }
+    ],
+    "contributors": {
+      "supportAndCare": [
+        "https://github.com/marcphilipp"
+      ],
+      "community": [
+        "https://github.com/sbrannen",
+        "https://github.com/mpkorstanje",
+        "https://github.com/kmsdevdata-sketch",
+        "https://github.com/manoelangelo",
+        "https://github.com/oTAETAEo"
+      ]
+    }
+  },
+  {
     "month": "OCTOBER",
     "year": 2026,
     "excerpt": "Released Open Test Reporting 0.3.0, let test engines and test orderers share data across the whole test run, fixed intermittent errors when scanning JAR files, and addressed a Guava CVE.",
