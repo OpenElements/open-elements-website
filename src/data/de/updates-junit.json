@@ -1,5 +1,128 @@
 [
   {
+    "month": "NOVEMBER",
+    "year": 2026,
+    "excerpt": "JUnit 6.2.0-M1 und 5.14.5 veröffentlicht, abgebrochene Testläufe schneller beendet, Unterstützung für alle Kotlin-Inline-Value-Typen in parametrisierten Tests hinzugefügt und ein Speicherleck im Extension-Store behoben.",
+    "categories": [
+      {
+        "title": "Releases",
+        "items": [
+          {
+            "text": "JUnit 6.2.0-M1",
+            "link": "https://github.com/junit-team/junit-framework/releases/tag/r6.2.0-M1",
+            "type": "FEATURE"
+          },
+          {
+            "text": "JUnit 5.14.5",
+            "link": "https://github.com/junit-team/junit-framework/releases/tag/r5.14.5",
+            "type": "MAINTENANCE"
+          }
+        ]
+      },
+      {
+        "title": "Lieferkettensicherheit",
+        "items": [
+          {
+            "text": "DNSSEC für junit.org aktivieren",
+            "link": "https://github.com/junit-team/dns/pull/44",
+            "type": "SECURITY"
+          }
+        ]
+      },
+      {
+        "title": "JUnit Framework",
+        "items": [
+          {
+            "text": "Abgebrochene Testläufe schneller beenden, indem zwischen Lifecycle-Methoden auf Abbruch geprüft wird",
+            "link": "https://github.com/junit-team/junit-framework/pull/6281",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Alle Kotlin-Inline-Value-Typen in parametrisierten Tests unterstützen",
+            "link": "https://github.com/junit-team/junit-framework/pull/6286",
+            "type": "FEATURE"
+          },
+          {
+            "text": "Test-Template-Aufrufe auf die Quelle ihrer Testdaten verweisen lassen",
+            "link": "https://github.com/junit-team/junit-framework/pull/6322",
+            "type": "FEATURE"
+          },
+          {
+            "text": "Konfiguration der festen Strategie für die parallele Ausführung validieren",
+            "link": "https://github.com/junit-team/junit-framework/pull/6251",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Einfache Deadlocks beim Aktualisieren des Extension-Stores erkennen, statt hängen zu bleiben",
+            "link": "https://github.com/junit-team/junit-framework/pull/6261",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Speicherleck im Extension-Store behoben",
+            "link": "https://github.com/junit-team/junit-framework/pull/6311",
+            "type": "BUG_FIX"
+          },
+          {
+            "text": "Fehlerbehebung für geerbte gleichnamige verschachtelte Testklassen auf 5.14.x zurückportiert",
+            "link": "https://github.com/junit-team/junit-framework/pull/6327",
+            "type": "BUG_FIX"
+          },
+          {
+            "text": "Warten auf laufende dynamische und parametrisierte Tests, wenn ihr übergeordneter Test fehlschlägt, auf 5.14.x zurückportiert",
+            "link": "https://github.com/junit-team/junit-framework/pull/6324",
+            "type": "BUG_FIX"
+          }
+        ]
+      },
+      {
+        "title": "Dokumentation & Website",
+        "items": [
+          {
+            "text": "Dokumentieren, wie Extensions Zustand mit Testklassen-Konstruktoren teilen können",
+            "link": "https://github.com/junit-team/junit-framework/pull/6307",
+            "type": "DOCUMENTATION"
+          },
+          {
+            "text": "Richtlinien zur KI-Nutzung zum Contribution Guide hinzufügen",
+            "link": "https://github.com/junit-team/junit-framework/pull/6254",
+            "type": "DOCUMENTATION"
+          }
+        ]
+      },
+      {
+        "title": "Build & Infrastruktur",
+        "items": [
+          {
+            "text": "Checkstyle beim Bauen mit Early-Access-Builds von JDK 28 lauffähig halten",
+            "link": "https://github.com/junit-team/junit-framework/pull/6277",
+            "type": "IMPROVEMENT"
+          }
+        ]
+      },
+      {
+        "title": "Wartung",
+        "items": [
+          {
+            "text": "Umfangreiche automatisierte Abhängigkeitspflege über alle Repositories hinweg via Renovate — 263 Update-PRs geprüft und gemergt",
+            "type": "MAINTENANCE"
+          }
+        ]
+      }
+    ],
+    "contributors": {
+      "supportAndCare": [
+        "https://github.com/marcphilipp"
+      ],
+      "community": [
+        "https://github.com/sbrannen",
+        "https://github.com/mpkorstanje",
+        "https://github.com/kmsdevdata-sketch",
+        "https://github.com/manoelangelo",
+        "https://github.com/oTAETAEo"
+      ]
+    }
+  },
+  {
     "month": "OCTOBER",
     "year": 2026,
     "excerpt": "Open Test Reporting 0.3.0 veröffentlicht, Test-Engines und Test-Sortierern das Teilen von Daten über den gesamten Testlauf ermöglicht, sporadische Fehler beim Durchsuchen von JAR-Dateien behoben und eine CVE in Guava adressiert.",
