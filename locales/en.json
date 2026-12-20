@@ -189,6 +189,188 @@
       "button": "Book appointment"
     }
   },
+  "craCheck": {
+    "metaTitle": "Free CRA check for Java projects – Support & Care – Open Elements",
+    "metaDescription": "Upload your SBOM and get a free short report on the CRA readiness of your Java application within minutes – built with the know-how of the maintainers of Apache Maven, JUnit and Apache Log4j.",
+    "breadcrumb": {
+      "label": "Breadcrumb",
+      "parent": "Support & Care",
+      "current": "CRA check"
+    },
+    "hero": {
+      "kicker": "Free CRA check for Java projects",
+      "title": "How CRA-ready is your Java application?",
+      "lead": "Upload your SBOM and get a free short report within minutes – built with the know-how of the maintainers of Apache Maven, JUnit and Apache Log4j.",
+      "checks": {
+        "vulnerabilities": "Known vulnerabilities – including actively exploited ones (CISA KEV, ENISA EUVD)",
+        "endOfSupport": "Release lines at end of support and unmaintained projects",
+        "singleMaintainer": "Dependencies that rely on a single person",
+        "sbomMaturity": "Maturity of your SBOM according to BSI TR-03183-2 and ENISA"
+      }
+    },
+    "form": {
+      "logoAlt": "Support & Care by Open Elements",
+      "cardLabel": "CRA check",
+      "dropTitle": "Drop your SBOM here or browse",
+      "dropHint": "CycloneDX or SPDX (JSON), max. 10 MB",
+      "detected": "{format} detected · {count} components",
+      "emailLabel": "Business email",
+      "emailPlaceholder": "name@company.com",
+      "optional": "(optional)",
+      "companyLabel": "Company",
+      "companyHint": "Shown in the report",
+      "roleLabel": "Role",
+      "roles": {
+        "development": "Development / architecture",
+        "security": "Security / compliance",
+        "management": "Executive / management",
+        "other": "Other"
+      },
+      "newsletterConsent": "Yes, send me the monthly Support & Care newsletter: new critical vulnerabilities in Java base libraries, CRA news from the ORC WG, webinar invitations. Unsubscribe at any time.",
+      "contactConsent": "An Open Elements expert may contact me by email about the results.",
+      "submit": "Get my free short report",
+      "submitting": "Sending …",
+      "fine": "You receive the report after confirming your email address – with or without the newsletter. Your SBOM is processed in the EU and deleted after 30 days. <details>Details</details> · <privacy>Privacy policy</privacy>",
+      "successTitle": "Almost done – please confirm your email address",
+      "successText": "We sent an email to <b>{email}</b>. Once you confirm, we start the analysis; your short report arrives within minutes.",
+      "errors": {
+        "noFile": "Please choose an SBOM first.",
+        "notSbom": "No CycloneDX or SPDX SBOM (JSON) detected.",
+        "fileTooLarge": "The file is larger than 10 MB.",
+        "invalidEmail": "Please enter a valid email address.",
+        "unsupportedFormat": "This is not an SBOM in JSON format. Please upload CycloneDX or SPDX as JSON.",
+        "invalidSbom": "This is not a valid CycloneDX or SPDX SBOM.",
+        "noComponents": "The SBOM contains no third-party components.",
+        "rateLimit": "Too many requests. Please try again later.",
+        "mailFailed": "We could not send the confirmation email. Please try again later.",
+        "invalidInput": "Please check your entries.",
+        "captcha": "The bot check failed or has expired. Please confirm again that you are not a robot.",
+        "requestFailed": "The request failed.",
+        "unreachable": "The server cannot be reached."
+      }
+    },
+    "trust": {
+      "maintainersOf": "By the maintainers of",
+      "foundingMember": "Founding member of the",
+      "fundedBy": "Parts of our work are funded by the",
+      "trademarks": "Apache Maven, Apache Log4j, Apache Commons, Apache and the related logos are trademarks of the Apache Software Foundation. Eclipse Temurin and Eclipse Adoptium are trademarks of the Eclipse Foundation. JUnit and other names and logos mentioned belong to their respective owners. They refer to our work as maintainers and committers and do not imply endorsement of this offering by the projects or foundations."
+    },
+    "example": {
+      "kicker": "What you get",
+      "title": "An honest picture of your open-source foundation",
+      "text": "An overall score, seven assessment areas and the three most important findings – with names and versions, not just numbers. Plus the list of work packages we see for your project.",
+      "figures": {
+        "areas": "assessment areas",
+        "sources": "data sources",
+        "time": "to your report"
+      },
+      "sources": "Data sources include Maven Central, GitHub, OSV, ENISA EUVD, FIRST EPSS, CISA KEV, OpenSSF Scorecard, endoflife.date.",
+      "imageAlt": "Example overview page of a report with overall score and radar chart"
+    },
+    "steps": {
+      "title": "How it works",
+      "upload": {
+        "title": "Upload your SBOM",
+        "text": "No SBOM at hand? One command in your Maven project: <code>mvn org.cyclonedx:cyclonedx-maven-plugin:makeAggregateBom</code> (result: <code>target/bom.json</code>, <docs>docs</docs>). Gradle and other tools: see the <faq>FAQ</faq>."
+      },
+      "confirm": {
+        "title": "Confirm your email",
+        "text": "One click in the confirmation email – so the report reaches nobody but you."
+      },
+      "receive": {
+        "title": "Receive your report",
+        "text": "As a PDF via link, available for 30 days. On request, we walk you through the results in 30 minutes."
+      }
+    },
+    "whyNow": {
+      "kicker": "Why now",
+      "title": "The Cyber Resilience Act covers your dependencies, too",
+      "text": "Manufacturers are responsible for their entire software – including all open-source components, which usually make up more than 70 % of the code.",
+      "reporting": {
+        "when": "since 11 Sep 2026",
+        "what": "Reporting of actively exploited vulnerabilities: early warning within 24 h, notification within 72 h"
+      },
+      "obligations": {
+        "when": "from 11 Dec 2027",
+        "what": "all obligations, including an SBOM per product and vulnerability handling throughout the support period"
+      },
+      "fines": {
+        "when": "up to €15 m",
+        "what": "or 2.5 % of worldwide annual turnover in fines"
+      }
+    },
+    "compare": {
+      "title": "Short report and full assessment",
+      "short": "Short report",
+      "full": "Full report",
+      "expert": "Expert assessment",
+      "rows": {
+        "overview": "Overall score, radar chart, top 3 findings",
+        "workPackages": "Proposed work packages",
+        "vulnerabilities": "All vulnerabilities, component list, dependency tree",
+        "upstream": "Upstream health and OSPS Baseline per project",
+        "review": "Expert review, CRA gap analysis, workshop with maintainers",
+        "price": "Price"
+      },
+      "workPackagesShort": "titles",
+      "workPackagesFull": "with effort and successor",
+      "workPackagesExpert": "with roadmap",
+      "priceShort": "free",
+      "priceFull": "from €490",
+      "priceExpert": "from €2,900",
+      "included": "included",
+      "notIncluded": "not included",
+      "fine": "Prices excl. VAT, placeholders for the prototype. The full report price is credited towards an expert assessment or a Support & Care subscription."
+    },
+    "privacy": {
+      "title": "Your data stays yours",
+      "noCode": {
+        "title": "No source code is shared",
+        "text": "An SBOM is a bill of materials: names and versions of components, no code."
+      },
+      "eu": {
+        "title": "Processed in the EU",
+        "text": "Hosted in Germany / the EU, encrypted storage."
+      },
+      "deleted": {
+        "title": "Deleted after 30 days",
+        "text": "Or right away – via the link in your report email."
+      },
+      "coordinates": {
+        "title": "Only public coordinates",
+        "text": "We only ask public databases about components such as <code>log4j-core 2.14.1</code> – never about your company or product name."
+      }
+    },
+    "faq": {
+      "title": "FAQ",
+      "free": {
+        "q": "Why is the short report free?",
+        "a": "Because we want to show what we can do: we maintain key Java base libraries and offer maintenance and CRA support for exactly this layer with Support & Care. And because we want to share knowledge – that is what open source is built on. That is why we are happy to give part of our analysis away for free."
+      },
+      "gradle": {
+        "q": "What if we use Gradle?",
+        "a": "Add the CycloneDX Gradle plugin to your build file (<code>id(\"org.cyclonedx.bom\") version \"3.5.1\"</code>), run <code>./gradlew cyclonedxBom</code> and upload <code>build/reports/cyclonedx/bom.json</code>. Step by step: <link>CycloneDX Gradle plugin quick start</link>."
+      },
+      "otherTools": {
+        "q": "We use another build tool. How do we get an SBOM?",
+        "a": "There are CycloneDX or SPDX generators for almost every build tool; the <link>CycloneDX Tool Center</link> lists them. You can upload CycloneDX (JSON) as well as SPDX 2.2/2.3 (JSON) and SPDX 3.0 (JSON-LD). And of course you can always <contact>contact us</contact> – we are happy to help you create an SBOM for your project."
+      },
+      "funding": {
+        "q": "Who pays for contributions to open-source projects?",
+        "a": "Many proposed work packages are contributions to the open-source projects themselves – such as SBOMs with each release, signed releases or bug fixes. This kind of work can be funded by the Sovereign Tech Agency’s <link>Sovereign Tech Resilience</link> program. Open Elements is an implementation partner there and helps projects get admitted. If a project is accepted, ideally there are no costs for you. The Sovereign Tech Agency decides on admission."
+      },
+      "conformity": {
+        "q": "Does the report replace a CRA conformity assessment?",
+        "a": "No. It is an automated first assessment of your open-source foundation. Conformity assessment remains the manufacturer’s task; we are happy to help with it."
+      }
+    },
+    "cta": {
+      "logoAlt": "Support & Care by Open Elements",
+      "title": "Know more in five minutes",
+      "text": "Free, no obligation, data in the EU.",
+      "button": "Check my SBOM"
+    }
+  },
   "dltLecture": {
     "metaTitle": "DLT & Digital Trust Lecture - Open Elements",
     "metaDescription": "Since 2023 Hendrik Ebbers has been offering the lecture 'Distribution Ledger Technology and Digital Trust'.",

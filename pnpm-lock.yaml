@@ -143,6 +143,9 @@ importers:
       '@netlify/plugin-nextjs':
         specifier: ^5.15.3
         version: 5.15.3
+      altcha:
+        specifier: 3.8.0
+        version: 3.8.0
       github-slugger:
         specifier: ^2.0.0
         version: 2.0.0
@@ -1358,6 +1361,9 @@ packages:
   ajv@6.15.0:
     resolution: {integrity: sha512-fgFx7Hfoq60ytK2c7DhnF8jIvzYgOMxfugjLOSMHjLIPgenqa7S7oaagATUq99mV6IYvN2tRmC0wnTYX6iPbMw==}
 
+  altcha@3.8.0:
+    resolution: {integrity: sha512-Q+Nbxk775eoqf/qrO0mFP3WJpwdMYmvUgwjtH7/3HH6N3u8bOTodN0Ecp70vgLUMgfW+C+QCXcP8C4J/VMjTNw==}
+
   ansi-styles@4.3.0:
     resolution: {integrity: sha512-zbB9rCJAT1rbjiVDb2hqKFHNYLxgtk8NURxZ3IZwD3F6NtxbXZQCnnSi1Lkx+IDohdPlFp222wVALIheZJQSEg==}
     engines: {node: '>=8'}
@@ -1971,6 +1977,9 @@ packages:
   has-tostringtag@1.0.2:
     resolution: {integrity: sha512-NqADB8VjPFLM2V0VvHUewwwsw0ZWBaIdgo+ieHtK3hasLz4qeCRjYcqfB6AQrBggRKppKF8L52/VqdVsO47Dlw==}
     engines: {node: '>= 0.4'}
+
+  hash-wasm@4.13.0:
+    resolution: {integrity: sha512-GrWl7wsV46fKIXQZB5ebskLZLAmKL6d9RS0fspCxDeQyjoNu1AfTJTMLPOJyfzaQm0ldFiwFN21/w+sE/kgEFQ==}
 
   hasown@2.0.3:
     resolution: {integrity: sha512-ej4AhfhfL2Q2zpMmLo7U1Uv9+PyhIZpgQLGT1F9miIGmiCJIoCgSmczFdrc97mWT4kVY72KA+WnnhJ5pghSvSg==}
@@ -3920,6 +3929,10 @@ snapshots:
       json-schema-traverse: 0.4.1
       uri-js: 4.4.1
 
+  altcha@3.8.0:
+    dependencies:
+      hash-wasm: 4.13.0
+
   ansi-styles@4.3.0:
     dependencies:
       color-convert: 2.0.1
@@ -4707,6 +4720,8 @@ snapshots:
   has-tostringtag@1.0.2:
     dependencies:
       has-symbols: 1.1.0
+
+  hash-wasm@4.13.0: {}
 
   hasown@2.0.3:
     dependencies:
