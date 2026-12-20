@@ -1,5 +1,115 @@
 [
   {
+    "month": "NOVEMBER",
+    "year": 2026,
+    "excerpt": "Maven-Releases mit ATR getestet, Detailseiten zum SBOM Reporting hinzugefügt, Maven Surefire 3.7.0 vorbereitet und einen Blog gestartet, der Mythen über Maven widerlegt.",
+    "categories": [
+      {
+        "title": "Security of the Supply Chain",
+        "items": [
+          {
+            "text": "SBOM Reporting-Frontend-Designs nach Team-Feedback verfeinert; Steuerelemente, Zustände und Elevation.",
+            "type": "IMPROVEMENT",
+            "link": "https://github.com/support-and-care/sbom-reporting/issues/4"
+          },
+          {
+            "text": "Konfiguration für ATR in Maven-Projekten vorbereiten.",
+            "type": "IMPROVEMENT",
+            "link": "https://github.com/support-and-care/maven-support-and-care/issues/256#issuecomment-7359426482"
+          },
+          {
+            "text": "Maven-Releases mit ATR getestet; ein POC-Projekt mit Maven für ATR-Releases vorbereitet und daran gearbeitet; Release-Dokumentation für Maven-Projekte aktualisiert.",
+            "type": "IMPROVEMENT",
+            "link": "https://github.com/support-and-care/maven-support-and-care/issues/259#issuecomment-7359422872"
+          },
+          {
+            "text": "SBOM Reporting-Projekt-Detailseite gebaut.",
+            "type": "IMPROVEMENT",
+            "link": "https://github.com/support-and-care/sbom-reporting/pull/43"
+          },
+          {
+            "text": "SBOM Reporting-Artefakt-Detailseite gebaut.",
+            "type": "IMPROVEMENT",
+            "link": "https://github.com/support-and-care/sbom-reporting/pull/53"
+          },
+          {
+            "text": "SBOM-Uploads zu Dependency-Track behoben, indem der Build-Workflow auf den neuen API-Server ausgerichtet wurde, und ein fehlschlagendes Projekt daran gehindert wurde, alle anderen SBOM-Jobs abzubrechen.",
+            "type": "IMPROVEMENT",
+            "link": "https://github.com/support-and-care/maven-sbom-deployment-workflow/pull/20"
+          },
+          {
+            "text": "SBOMs nur für Maven-Projekte gebaut und vorübergehende Maven Central-Fehler im SBOM-Deploy-Workflow erneut versucht.",
+            "type": "IMPROVEMENT",
+            "link": "https://github.com/support-and-care/maven-sbom-deployment-workflow/pull/21"
+          }
+        ]
+      },
+      {
+        "title": "Wartung",
+        "items": [
+          {
+            "text": "Release von Maven Surefire 3.7.0 (nur Junit-Plattform) vorbereiten, um verwandte Probleme zu beheben. Verwandte Arbeitsaufgaben und Pull‑Request‑Links unten.",
+            "type": "MAINTENANCE",
+            "link": "https://github.com/support-and-care/maven-support-and-care/issues/246#issuecomment-7277949434"
+          },
+          {
+            "text": "Ausführung optimiert, wenn Phasen desselben Lebenszyklus aufgerufen werden.",
+            "type": "MAINTENANCE",
+            "link": "https://github.com/support-and-care/maven-support-and-care/issues/252"
+          }
+        ]
+      },
+      {
+        "title": "Modernisierung",
+        "items": [
+          {
+            "text": "Analyse der Aggregationsunterstützung in Maven.",
+            "type": "IMPROVEMENT",
+            "link": "https://github.com/support-and-care/maven-support-and-care/issues/267"
+          }
+        ]
+      },
+      {
+        "title": "Dokumentation",
+        "items": [
+          {
+            "text": "Blog für Artikel über falsche Aussagen über Maven einrichten.",
+            "type": "DOCUMENTATION",
+            "link": "https://github.com/support-and-care/doc-for-maven/pull/33"
+          },
+          {
+            "text": "Artikel \"Falsche Aussagen über Maven: 'mvn clean install' (nicht) verwenden\" schreiben.",
+            "type": "DOCUMENTATION",
+            "link": "https://github.com/support-and-care/maven-support-and-care/issues/61"
+          },
+          {
+            "text": "Artikel \"Falsche Aussagen über Maven: Maven ist langsam\" schreiben.",
+            "type": "DOCUMENTATION",
+            "link": "https://github.com/support-and-care/maven-support-and-care/issues/263"
+          },
+          {
+            "text": "Designfragen für den Kickoff des Maven Plugin Catalogue formulieren.",
+            "type": "IMPROVEMENT",
+            "link": "https://github.com/support-and-care/doc-for-maven/issues/34"
+          }
+        ]
+      }
+    ],
+    "contributors": {
+      "supportAndCare": [
+        "https://github.com/Bukama",
+        "https://github.com/Mayaleeeee",
+        "https://github.com/Ndacyayisenga-droid",
+        "https://github.com/marcphilipp",
+        "https://github.com/grobmeier",
+        "https://github.com/olamy",
+        "https://github.com/sebtiem",
+        "https://github.com/slawekjaranowski",
+        "https://github.com/sparsick"
+      ]
+    }
+  },
+  {
     "month": "OCTOBER",
     "year": 2026,
     "excerpt": "Erweiterte Apache Trusted Releases (ATR)-Einführung für Maven-Projekte und das atr-maven-Plugin, SBOM Reporting mit Dependency-Track-Integration gestartet und Maven Surefire 3.6.1 veröffentlicht sowie Integration‑Test‑Fehlerbehebungen für Maven 3.10.0 und Maven 4 bereitgestellt.",
