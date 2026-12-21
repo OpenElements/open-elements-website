@@ -36,6 +36,7 @@
   },
   "dependencies": {
     "@netlify/plugin-nextjs": "^5.15.3",
+    "altcha": "3.8.0",
     "github-slugger": "^2.0.0",
     "gray-matter": "^4.0.3",
     "next": "^16.2.11",
