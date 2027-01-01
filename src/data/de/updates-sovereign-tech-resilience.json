@@ -1,0 +1,47 @@
+[
+  {
+    "title": "AssertJ",
+    "start": "2026-11",
+    "excerpt": "Die AssertJ-Dokumentation wurde auf Antora migriert: Die Dokumentation jedes Moduls liegt jetzt im selben Repository wie der jeweilige Code. Eine neue Dokumentationsseite stellt für jedes Release eine eigene Version von User Guide und Javadoc bereit. Das AssertJ-Team hat anschließend ein eigenes Theme ergänzt.",
+    "categories": [
+      {
+        "title": "Dokumentation",
+        "items": [
+          {
+            "text": "Neue Antora-basierte Dokumentationsseite unter docs.assertj.dev",
+            "link": "https://docs.assertj.dev/",
+            "type": "DOCUMENTATION"
+          },
+          {
+            "text": "Dokumentation jedes Moduls in das Repository des zugehörigen Codes verschoben",
+            "link": "https://github.com/assertj/docs.assertj.dev/issues/2",
+            "type": "DOCUMENTATION"
+          },
+          {
+            "text": "Eigene Version des User Guides für jedes Release",
+            "link": "https://github.com/assertj/docs.assertj.dev/issues/2",
+            "type": "DOCUMENTATION"
+          },
+          {
+            "text": "Javadoc jedes Releases auf der neuen Seite statt auf javadoc.io",
+            "link": "https://github.com/assertj/docs.assertj.dev/issues/2",
+            "type": "DOCUMENTATION"
+          },
+          {
+            "text": "Weiterleitungen von Links der alten Seite",
+            "link": "https://github.com/assertj/docs.assertj.dev/issues/2",
+            "type": "MAINTENANCE"
+          }
+        ]
+      }
+    ],
+    "contributors": {
+      "supportAndCare": ["https://github.com/marcphilipp"],
+      "community": [
+        "https://github.com/scordio",
+        "https://github.com/joel-costigliola",
+        "https://github.com/VanRoy"
+      ]
+    }
+  }
+]

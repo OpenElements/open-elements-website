@@ -16,14 +16,20 @@ export async function generateMetadata({
   const { locale, project } = await params;
   const name = getProject(project)?.name;
   const t = await getTranslations({ locale, namespace: 'updates' });
-  const title = t('metaTitle', { project: name ?? '' });
+  // A project may override the "monthly" wording with its own messages.
+  const title = t.has(`${project}.metaTitle`)
+    ? t(`${project}.metaTitle`)
+    : t('metaTitle', { project: name ?? '' });
+  const description = t.has(`${project}.description`)
+    ? t(`${project}.description`)
+    : t('metaDescription');
 
   return {
     title,
-    description: t('metaDescription'),
+    description,
     openGraph: {
       title,
-      description: t('metaDescription'),
+      description,
       type: 'website',
     },
   };

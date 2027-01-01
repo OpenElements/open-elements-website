@@ -740,11 +740,17 @@
     "german": "Deutsch"
   },
   "updates": {
+    "sovereign-tech-resilience": {
+      "metaTitle": "Updates zu Sovereign Tech Resilience | Open Elements",
+      "title": "Sovereign Tech Resilience",
+      "description": "Als Partner der Sovereign Tech Agency helfen wir Open-Source-Projekten, ihre technischen Schulden abzubauen. Hier zeigen wir, was wir für jedes Projekt getan haben."
+    },
     "metaTitle": "Monatliche Updates zu {project} | Open Elements",
     "metaDescription": "Verfolgen Sie unseren monatlichen Fortschritt bei Open-Source-Projekten — Funktionen, Fixes und Community-Beiträge.",
     "title": "Monatliche Updates",
     "description": "Ein transparenter Blick auf unsere monatliche Arbeit an {project}",
     "latest": "Aktuell",
+    "since": "seit {date}",
     "contributors": "Mitwirkende",
     "supportAndCare": "Support & Care",
     "openElements": "Open Elements",

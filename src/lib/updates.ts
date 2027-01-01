@@ -1,11 +1,8 @@
 import fs from 'fs';
 import path from 'path';
-import type { MonthlyUpdate } from '@/types/updates';
+import type { Update } from '@/types/updates';
 
-export function getAllUpdates(
-  locale: string,
-  project: string,
-): MonthlyUpdate[] {
+export function getAllUpdates(locale: string, project: string): Update[] {
   const filePath = path.join(
     process.cwd(),
     'src',
@@ -19,5 +16,5 @@ export function getAllUpdates(
   }
 
   const raw = fs.readFileSync(filePath, 'utf8');
-  return JSON.parse(raw) as MonthlyUpdate[];
+  return JSON.parse(raw) as Update[];
 }
