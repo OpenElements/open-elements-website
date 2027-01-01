@@ -4,7 +4,7 @@ import { useState } from 'react';
 import Image from 'next/image';
 import type {
   Contributors,
-  MonthlyUpdate,
+  Update,
   UpdateCategory,
   ItemType,
 } from '@/types/updates';
@@ -37,28 +37,48 @@ function localizeMonth(month: string, locale: string): string {
     .toUpperCase();
 }
 
+// "NOV – DEC 2026", "NOV 2026 – FEB 2027", or "NOV 2026" for a single month.
+function formatPeriod(start: string, end: string, locale: string): string {
+  const fmt = (yearMonth: string, withYear: boolean) =>
+    new Intl.DateTimeFormat(locale, {
+      month: 'short',
+      year: withYear ? 'numeric' : undefined,
+      timeZone: 'UTC',
+    })
+      .format(new Date(`${yearMonth}-01`))
+      .replace('.', ''); // German abbreviates inconsistently: "Nov" but "Dez."
+  if (start === end) return fmt(end, true);
+  const sameYear = start.slice(0, 4) === end.slice(0, 4);
+  return `${fmt(start, !sameYear)} – ${fmt(end, true)}`;
+}
+
 function ProjectNav({ active }: { active: string }) {
   return (
     <nav className="flex flex-wrap items-center justify-center gap-3 mt-8">
-      {PROJECTS.map(({ project, name, logo }) => {
+      {PROJECTS.map(({ project, name, logo, tabLabel }) => {
         const isActive = project === active;
         return (
           <Link
             key={project}
             href={`/updates/${project}`}
             aria-current={isActive ? 'page' : undefined}
-            className={`flex items-center rounded-full border px-5 py-2.5 transition-colors ${
+            className={`flex items-center gap-2.5 rounded-full border px-5 py-2.5 transition-colors ${
               isActive
                 ? 'border-green bg-green-100'
                 : 'border-slate opacity-60 hover:opacity-100 hover:border-green/40'
             }`}>
             <Image
               src={logo}
-              alt={name}
+              alt={tabLabel ? '' : name}
               width={120}
               height={32}
               className="h-8 w-auto shrink-0"
             />
+            {tabLabel && (
+              <span className="whitespace-pre-line text-sm font-semibold leading-4">
+                {tabLabel}
+              </span>
+            )}
           </Link>
         );
       })}
@@ -235,14 +255,26 @@ function UpdateCard({
   isFirst,
   isLast,
 }: {
-  update: MonthlyUpdate;
+  update: Update;
   project: string;
   isFirst: boolean;
   isLast: boolean;
 }) {
   const t = useTranslations('updates');
   const locale = useLocale();
-  const month = localizeMonth(update.month, locale);
+  const isProject = 'title' in update;
+  // `when` is the label next to the timeline: a month, or a project's period.
+  let heading: string;
+  let when: string;
+  if ('title' in update) {
+    heading = update.title;
+    when = update.end
+      ? formatPeriod(update.start, update.end, locale)
+      : t('since', { date: formatPeriod(update.start, update.start, locale) });
+  } else {
+    when = localizeMonth(update.month, locale);
+    heading = `${when} ${update.year}`;
+  }
 
   return (
     <li className="relative flex md:gap-x-9 sm:gap-x-5 gap-x-3">
@@ -256,8 +288,8 @@ function UpdateCard({
       )}
 
       {/* Month label (desktop) */}
-      <p className="-top-3 font-semibold absolute lg:block hidden -left-16 text-xs uppercase tracking-wider text-green-300">
-        {month}
+      <p className="top-0 right-full mr-3 w-max max-w-28 text-right font-semibold absolute xl:block hidden text-xs uppercase tracking-wider text-green-300">
+        {when}
       </p>
 
       {/* Timeline dot */}
@@ -271,10 +303,11 @@ function UpdateCard({
       <div className="bg-white w-full shadow-5 rounded-4xl rounded-tl-none sm:p-6 p-4 relative">
         {/* Header */}
         <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1">
-          <h3 className="font-light text-2xl sm:text-3xl">
-            {month} {update.year}
-          </h3>
-          {isFirst && (
+          <h3 className="font-light text-2xl sm:text-3xl">{heading}</h3>
+          {isProject && (
+            <span className="text-sm text-blue/60 xl:hidden">{when}</span>
+          )}
+          {isFirst && !isProject && (
             <span className="text-xs bg-green-100 text-green-300 font-bold px-3 py-1 rounded-full">
               {t('latest')}
             </span>
@@ -316,7 +349,7 @@ export default function UpdatesClient({
   updates,
   project,
 }: {
-  updates: MonthlyUpdate[];
+  updates: Update[];
   project: string;
 }) {
   const t = useTranslations('updates');
@@ -349,9 +382,13 @@ export default function UpdatesClient({
 
         <div className="flex items-center justify-center pt-16 pb-4 sm:pt-36 sm:pb-12">
           <div className="relative flex flex-col items-center justify-center w-full">
-            <h1 className="text-center h1">{t('title')}</h1>
+            <h1 className="text-center h1">
+              {t.has(`${project}.title`) ? t(`${project}.title`) : t('title')}
+            </h1>
             <p className="max-w-3xl mx-auto text-center text-base">
-              {t('description', { project: projectName })}
+              {t.has(`${project}.description`)
+                ? t(`${project}.description`)
+                : t('description', { project: projectName })}
             </p>
             <Image
               src="/illustrations/line-p.svg"
@@ -370,7 +407,11 @@ export default function UpdatesClient({
         className="sm:space-y-12 space-y-8 container lg:max-w-6xl w-full relative lg:pt-16 pt-12 pb-28 lg:pl-28">
         {updates.map((update, idx) => (
           <UpdateCard
-            key={`${update.year}-${update.month}`}
+            key={
+              'title' in update
+                ? update.title
+                : `${update.year}-${update.month}`
+            }
             update={update}
             project={project}
             isFirst={idx === 0}

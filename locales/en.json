@@ -692,11 +692,17 @@
     }
   },
   "updates": {
+    "sovereign-tech-resilience": {
+      "metaTitle": "Sovereign Tech Resilience Updates | Open Elements",
+      "title": "Sovereign Tech Resilience",
+      "description": "As a partner of the Sovereign Tech Agency, we help open-source projects reduce their technical debt. Here is what we have done for each project."
+    },
     "metaTitle": "{project} Monthly Updates | Open Elements",
     "metaDescription": "Follow our monthly progress on open-source projects — features, fixes, and community contributions.",
     "title": "Monthly Updates",
     "description": "A transparent look at our monthly work on {project}",
     "latest": "Latest",
+    "since": "since {date}",
     "contributors": "Contributors",
     "supportAndCare": "Support & Care",
     "openElements": "Open Elements",
