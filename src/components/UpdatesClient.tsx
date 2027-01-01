@@ -256,7 +256,7 @@ function UpdateCard({
       )}
 
       {/* Month label (desktop) */}
-      <p className="-top-3 font-semibold absolute lg:block hidden -left-16 text-xs uppercase tracking-wider text-green-300">
+      <p className="top-0 right-full mr-3 w-max max-w-28 text-right font-semibold absolute xl:block hidden text-xs uppercase tracking-wider text-green-300">
         {month}
       </p>
 
