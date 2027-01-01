@@ -1,5 +1,244 @@
 [
   {
+    "month": "DECEMBER",
+    "year": 2026,
+    "excerpt": "Released TestNG Engine 1.1.1, introduced a new per-class-invocation test instance lifecycle, adopted Semantic Versioning 2.0, promoted long-standing Launcher and Suite APIs to stable, and fixed the reporting of early report and file entries.",
+    "categories": [
+      {
+        "title": "Releases",
+        "items": [
+          {
+            "text": "TestNG Engine 1.1.1",
+            "link": "https://github.com/junit-team/testng-engine/releases/tag/r1.1.1",
+            "type": "MAINTENANCE"
+          }
+        ]
+      },
+      {
+        "title": "Security of the Supply Chain",
+        "items": [
+          {
+            "text": "Work around CVE-2026-111497 in brotli4j (used by PlantUML when building the documentation)",
+            "link": "https://github.com/junit-team/junit-framework/commit/2768a843eb39d73ef3c6ec46542a1caad3d9d83b",
+            "type": "SECURITY"
+          }
+        ]
+      },
+      {
+        "title": "JUnit Framework",
+        "items": [
+          {
+            "text": "Introduce the PER_CLASS_INVOCATION test instance lifecycle",
+            "link": "https://github.com/junit-team/junit-framework/pull/6356",
+            "type": "FEATURE"
+          },
+          {
+            "text": "Adopt Semantic Versioning 2.0",
+            "link": "https://github.com/junit-team/junit-framework/pull/6410",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Promote Platform Launcher and Suite APIs introduced before 5.13 to stable",
+            "link": "https://github.com/junit-team/junit-framework/pull/6379",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Replace the DEPRECATED API status with @Deprecated",
+            "link": "https://github.com/junit-team/junit-framework/pull/6397",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Defer report and file entries published before a test has started",
+            "link": "https://github.com/junit-team/junit-framework/pull/6351",
+            "type": "BUG_FIX"
+          },
+          {
+            "text": "Fix null argument injection in lifecycle methods of parameterized classes",
+            "link": "https://github.com/junit-team/junit-framework/pull/6419",
+            "type": "BUG_FIX"
+          },
+          {
+            "text": "Preserve whitespace-only CSV fields when trimming is disabled",
+            "link": "https://github.com/junit-team/junit-framework/pull/6415",
+            "type": "BUG_FIX"
+          }
+        ]
+      },
+      {
+        "title": "Documentation & Website",
+        "items": [
+          {
+            "text": "Document maintained APIs in the API Evolution section",
+            "link": "https://github.com/junit-team/junit-framework/pull/6363",
+            "type": "DOCUMENTATION"
+          },
+          {
+            "text": "Document that report and file entries must be published during execution",
+            "link": "https://github.com/junit-team/junit-framework/pull/6352",
+            "type": "DOCUMENTATION"
+          }
+        ]
+      },
+      {
+        "title": "Build & Infrastructure",
+        "items": [
+          {
+            "text": "Include constants in the API report",
+            "link": "https://github.com/junit-team/junit-framework/pull/6409",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Prevent Renovate from updating Kotlin to 2.5 or later",
+            "link": "https://github.com/junit-team/junit-framework/pull/6354",
+            "type": "MAINTENANCE"
+          }
+        ]
+      },
+      {
+        "title": "Maintenance",
+        "items": [
+          {
+            "text": "Extensive automated dependency maintenance across all repositories via Renovate — 224 update PRs reviewed and merged",
+            "type": "MAINTENANCE"
+          }
+        ]
+      }
+    ],
+    "contributors": {
+      "supportAndCare": [
+        "https://github.com/marcphilipp"
+      ],
+      "community": [
+        "https://github.com/mpkorstanje",
+        "https://github.com/Aleexender",
+        "https://github.com/oTAETAEo"
+      ]
+    }
+  },
+  {
+    "month": "NOVEMBER",
+    "year": 2026,
+    "excerpt": "Released JUnit 6.2.0-M1 and 5.14.5, made cancelled test runs stop sooner, added support for all Kotlin inline value types in parameterized tests, and fixed a memory leak in the extension store.",
+    "categories": [
+      {
+        "title": "Releases",
+        "items": [
+          {
+            "text": "JUnit 6.2.0-M1",
+            "link": "https://github.com/junit-team/junit-framework/releases/tag/r6.2.0-M1",
+            "type": "FEATURE"
+          },
+          {
+            "text": "JUnit 5.14.5",
+            "link": "https://github.com/junit-team/junit-framework/releases/tag/r5.14.5",
+            "type": "MAINTENANCE"
+          }
+        ]
+      },
+      {
+        "title": "Security of the Supply Chain",
+        "items": [
+          {
+            "text": "Enable DNSSEC for junit.org",
+            "link": "https://github.com/junit-team/dns/pull/44",
+            "type": "SECURITY"
+          }
+        ]
+      },
+      {
+        "title": "JUnit Framework",
+        "items": [
+          {
+            "text": "Stop cancelled test runs sooner by checking for cancellation between lifecycle methods",
+            "link": "https://github.com/junit-team/junit-framework/pull/6281",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Support all Kotlin inline value types in parameterized tests",
+            "link": "https://github.com/junit-team/junit-framework/pull/6286",
+            "type": "FEATURE"
+          },
+          {
+            "text": "Let test template invocations point to the source of their test data",
+            "link": "https://github.com/junit-team/junit-framework/pull/6322",
+            "type": "FEATURE"
+          },
+          {
+            "text": "Validate the configuration of the fixed parallel execution strategy",
+            "link": "https://github.com/junit-team/junit-framework/pull/6251",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Detect simple deadlocks when updating the extension store instead of hanging",
+            "link": "https://github.com/junit-team/junit-framework/pull/6261",
+            "type": "IMPROVEMENT"
+          },
+          {
+            "text": "Fix a memory leak in the extension store",
+            "link": "https://github.com/junit-team/junit-framework/pull/6311",
+            "type": "BUG_FIX"
+          },
+          {
+            "text": "Backport the fix for inherited nested test classes with the same name to 5.14.x",
+            "link": "https://github.com/junit-team/junit-framework/pull/6327",
+            "type": "BUG_FIX"
+          },
+          {
+            "text": "Backport waiting for running dynamic and parameterized tests when their parent fails to 5.14.x",
+            "link": "https://github.com/junit-team/junit-framework/pull/6324",
+            "type": "BUG_FIX"
+          }
+        ]
+      },
+      {
+        "title": "Documentation & Website",
+        "items": [
+          {
+            "text": "Document how to share state with test class constructors in extensions",
+            "link": "https://github.com/junit-team/junit-framework/pull/6307",
+            "type": "DOCUMENTATION"
+          },
+          {
+            "text": "Add guidelines on AI usage to the contribution guide",
+            "link": "https://github.com/junit-team/junit-framework/pull/6254",
+            "type": "DOCUMENTATION"
+          }
+        ]
+      },
+      {
+        "title": "Build & Infrastructure",
+        "items": [
+          {
+            "text": "Keep Checkstyle working when building with JDK 28 early-access builds",
+            "link": "https://github.com/junit-team/junit-framework/pull/6277",
+            "type": "IMPROVEMENT"
+          }
+        ]
+      },
+      {
+        "title": "Maintenance",
+        "items": [
+          {
+            "text": "Extensive automated dependency maintenance across all repositories via Renovate — 263 update PRs reviewed and merged",
+            "type": "MAINTENANCE"
+          }
+        ]
+      }
+    ],
+    "contributors": {
+      "supportAndCare": [
+        "https://github.com/marcphilipp"
+      ],
+      "community": [
+        "https://github.com/sbrannen",
+        "https://github.com/mpkorstanje",
+        "https://github.com/kmsdevdata-sketch",
+        "https://github.com/manoelangelo",
+        "https://github.com/oTAETAEo"
+      ]
+    }
+  },
+  {
     "month": "OCTOBER",
     "year": 2026,
     "excerpt": "Released Open Test Reporting 0.3.0, let test engines and test orderers share data across the whole test run, fixed intermittent errors when scanning JAR files, and addressed a Guava CVE.",
